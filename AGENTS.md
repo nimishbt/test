@@ -51,20 +51,44 @@ flowchart LR
 
 - **Ingest** (open-knowledge skill) → **research** (`/research-with-sources`) → **consolidate** (`/consolidate-notes`). Don't chain these silently; ask me before each step.
 - **Project work** is the main feed. When a project note mentions a reusable fact, failure, or choice, propose a `lessons/`, `decisions/` or `components/` page and link it back to the project.
-- **Mindset** is mine. You may propose new principles (with evidence links) but never write them as settled without my confirmation; mark proposals `status: proposed`.
+- **Mindset** is mine. You may propose new principles (with evidence links) in chat; write them only after I approve (see §6), marked `status: proposed` until I confirm them as settled.
 
 ## 4. Engineering rules
 
 - **Safety is never guessed.** Any statement about PL/SIL, stopping distances, safety categories, guarding distances or standard clauses must cite a source in `external-sources/` or be marked `(TODO: needs source)`. Flag safety implications in every design answer.
 - **Show the numbers.** Sizing (cylinders, servos, air, power, FOV/resolution, cycle time) shows inputs, formula, result and margin, with the source of every input.
 - **Specs come from datasheets.** Component specs cite the ingested datasheet; experience notes cite the project or lesson they came from.
+- **PDFs: ask me for a screenshot.** When you need information from a PDF (datasheet, manual, product spec, standard, drawing), don't download it or read through the whole file. Ask me for a screenshot of the specific page, table or figure. Say exactly what you need: document name and number if known, revision, the data (e.g. "payload vs. reach diagram", "IP rating table") and the page or section if you know it.
+  - Save each screenshot in [external-sources](./external-sources/) as `<maker>-<doc-number>-p<page>.png`, with a `clip` page next to it that gives the document name, number, revision and page, and transcribes the values you used.
+  - Component pages and projects cite that clip page.
+  - If a screenshot is unreadable or cut off, ask for a better one. Don't guess the missing values.
+  - Applies to safety data too: PL/SIL, stopping times and safety distances still need a screenshot-backed clip, or `(TODO: needs source)`.
+  - Only open a full PDF if I tell you to.
 - **Distinguish** KB fact, my stated preference, and your own general knowledge.
 - **Units:** SI by default; state units on every number.
 
-## 5. Bookkeeping (you do this, without being asked)
+## 5. Grow it incrementally
+
+This system is meant to change as I use it, not get built all at once.
+
+- Add pages, templates, rules or agents only when a real task needs them. Capture what the task actually showed, not a guess at everything I might need.
+- At the end of a task, propose at most one or two small improvements (a new rule, a playbook step, a template field, a skill). Make them after I agree.
+- Draft rules stay `status: draft` until I've used them on a real job. When they get used, confirm or correct them and update `last_verified`.
+- When something you did was wrong for my use case, fix the rule that caused it, not just the output.
+
+## 6. Protected folders: ask me first
+
+[playbooks](./playbooks/), [mindset](./mindset/) and [articles](./articles/) are mine to approve.
+
+- Never create, edit, move or delete anything in these folders without my explicit approval for that specific change.
+- Propose first: say which page, and show the exact text you want to add or change (a short before/after). Then wait for my yes.
+- Approval covers only the change I approved. A new or different change needs a new yes.
+- Everywhere else (projects, decisions, lessons, components, external-sources, log) the normal bookkeeping below still applies.
+
+## 7. Bookkeeping (you do this, without being asked)
 
 - Use the folder template for every new doc; set `cluster:` and link related pages at creation (project ↔ decisions ↔ lessons ↔ components).
 - Keep `used_in` on components and `projects:` on decisions/lessons current.
-- When a lesson changes how I work, update the matching playbook and link the lesson in its "Shaped by" section.
+- When a lesson changes how I work, propose the matching playbook change (and the "Shaped by" link) for my approval, per §6.
 - After any turn that changes content, append one entry to [the work log](./log.md).
 - Periodically offer a lint pass: orphan pages, stale `last_verified` playbooks, components with `verdict: untested` that now have field experience, decisions still `proposed`.

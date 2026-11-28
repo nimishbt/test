@@ -45,7 +45,7 @@ What I pick unless there is a reason not to. Break a default only with a stated 
 | Vision hardware / software | TODO | |
 | Pneumatics vendor | TODO | |
 | Fieldbus / network | TODO | |
-| CAD / E-CAD tools | TODO | |
+| CAD / E-CAD tools | SolidWorks is the main modelling tool (final models and drawings). SolidCraft for concepts and early modelling, handed to SolidWorks via STEP. E-CAD: TODO | SolidWorks is what we build and release in; SolidCraft lets Claude model concepts directly. See [0002](../decisions/0002-solidcraft-concept-solidworks-final.md) |
 | Panel standards (e.g. client spec, UL/IEC) | TODO | |
 | Safety standards I design to | TODO | |
 
@@ -69,4 +69,5 @@ Individual principles live as their own pages in [mindset](./) (template: `princ
 - Show the numbers (sizing, cycle time, safety margins) and where each came from.
 - Flag safety implications explicitly; never hand-wave a safety function.
 - Say "not in the knowledge base" when it isn't, then offer to research it.
+- Grow this knowledge base as I use it, one real task at a time. Don't build big structures, agents or pages ahead of need. Propose the next small improvement when a task shows it's needed.
 - TODO — adjust to taste.

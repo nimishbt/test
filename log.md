@@ -14,3 +14,106 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Added discipline folders under articles/: electrical, mechanical, controls, robotics, vision, pneumatics, safety, systems.
 - Files touched: [Start here](./index.md), [Agent rules](./AGENTS.md), [CLAUDE](./CLAUDE.md), [How I think](./mindset/how-i-think.md)
 - Open follow-ups: fill in How I think; backfill 2–3 past projects; write a kickoff playbook.
+
+## 2026-11-28: CAD library and project data storage decided
+
+- Recorded [0001 — CAD library and project data storage](./decisions/0001-cad-library-and-project-data-storage.md) (accepted): Google Drive for library and project data; STEP for 3D, DXF for 2D. Working conventions are listed as agent proposals, not yet confirmed.
+- Added a "CAD files" section (Drive links, format, source/date) to the component template.
+- Open follow-ups: confirm or adjust the conventions; create the Drive folder structure; ingest sources for STEP AP242, DXF and Drive version retention; set the CAD/E-CAD default in [How I think](./mindset/how-i-think.md).
+
+## 2026-11-28: CAD workflow rules drafted
+
+- Added [CAD workflow rules](./playbooks/cad-workflow-rules.md) (draft): Drive folder tree, add-a-library-part, project CAD and release checklists, safety notes. Linked from [decision 0001](./decisions/0001-cad-library-and-project-data-storage.md).
+- Open follow-ups: confirm the rules; scope the CAD agent (tool, tasks, permissions).
+
+## 2026-11-28: CAD tools set; incremental-growth rule
+
+- Recorded [0002 — SolidCraft for concepts, SolidWorks for final models](./decisions/0002-solidcraft-concept-solidworks-final.md) (accepted).
+- Added a "Concept to SolidWorks hand-off" checklist to [CAD workflow rules](./playbooks/cad-workflow-rules.md).
+- Set the CAD default in [How I think](./mindset/how-i-think.md) and added the preference to grow the KB one task at a time.
+- Added §5 "Grow it incrementally" to [Agent rules](./AGENTS.md); Bookkeeping is now §6.
+- CAD agent deliberately not built yet: build it after the first real concept-to-SolidWorks job shows what it needs.
+
+## 2026-11-28: Project "primary" added
+
+- Created [primary — brief](./projects/2026-tbd-primary/brief.md) and [primary — IRB 360-6/1600 SolidCraft model](./projects/2026-tbd-primary/irb360-model.md) from my Google Drive records (project context file 2026-11-16, session note 2026-11-16, project code list 2026-11-10).
+- Folder uses `tbd` for the client until it is known.
+- Not done yet (proposed): ABB IRB 360 component page, SolidCraft delta-modelling lesson, ingest of ABB spec 3HAC079010-001 Rev F, Venturi as its own project.
+
+## 2026-11-28: Project "primary" updated from the hub chat
+
+- [primary — brief](./projects/2026-tbd-primary/brief.md): multi-SKU envelope (T130 = design SKU); product design implications (AI); 8-step free-first simulation plan, next step pick-zone sweep 300–900 pitas/min; SolidCraft concept → SolidWorks via per-sub-assembly modelling instructions; new open items (SKU list, robot variant, SolidWorks Simulation, SolidWorks standards); Drive folder path updated; author set.
+- [IRB 360-6/1600 model](./projects/2026-tbd-primary/irb360-model.md): 2026-11-14 inspection findings and variant question added.
+
+## 2026-11-28: primary rate unit set to picks/min
+
+- [primary — brief](./projects/2026-tbd-primary/brief.md): throughput now defined in picks/min (1 pita per pick); stacks/min derived as picks/min ÷ 6.
+
+## 2026-11-28: primary placeholder rate
+
+- [primary — brief](./projects/2026-tbd-primary/brief.md): placeholder 1440 picks/min for the whole machine (240 stacks/min); confirm before use in architecture calculations.
+
+## 2026-11-28: PDF screenshot rule
+
+- Added to [Agent rules](./AGENTS.md) §4: for PDF information, ask me for a screenshot of the specific page/table/figure instead of downloading or reading the whole PDF. Screenshots go in `external-sources/` as `<maker>-<doc-number>-p<page>.png` with a clip page; full PDFs are opened only on my instruction.
+- Updated the spec TODO in [IRB 360-6/1600 model](./projects/2026-tbd-primary/irb360-model.md) to follow it.
+
+## 2026-11-28: ABB IRB 360 product spec ingested
+
+- Sources ingested: [ABB 3HAC079010-001 Rev F, IRB 360 (OmniCore)](./external-sources/abb-irb360-omnicore-3hac079010-001-revF/index.md) — my Markdown conversion (8 section files incl. full spec, 20 figures), verbatim with source frontmatter added.
+- Linked from [primary — brief](./projects/2026-tbd-primary/brief.md) and [IRB 360-6/1600 model](./projects/2026-tbd-primary/irb360-model.md); removed the model page's "needs source" TODO.
+- Open follow-ups: re-check the model page's geometry table against the ingested spec; ABB IRB 360 component page.
+
+## 2026-11-28: Component page ABB IRB 360 FlexPicker
+
+- Created [ABB IRB 360 FlexPicker](./components/abb-irb-360-flexpicker.md) from spec 3HAC079010-001 Rev F: variants and working space, washdown/option compatibility, mass/environment, payload and inertia limits, motion/accuracy, cycle times, mounting loads, frame frequency (>17 Hz / >40 Hz), fastening, flange, cables, warranty, safety refs.
+- Finding: WashDown/Stainless arms not available on 1/1600, 8/1130, 6/1600 — added as a risk to [primary — brief](./projects/2026-tbd-primary/brief.md).
+- Open follow-ups: transcribe load-diagram L/Z limits (1/1130, 3/1130); ingest stopping distances 3HAC048645-001; confirm washdown availability with ABB.
+
+## 2026-11-28: ABB stopping distances ingested
+
+- Sources ingested: [ABB 3HAC048645-001 Rev AF, robot stopping distances per ISO 10218-1](./external-sources/abb-robot-stopping-distances-3hac048645-001-revAF/index.md) — all 28 text files; images only for front matter, IRB 360, 365, 390 (44 of 978).
+- [ABB IRB 360 FlexPicker](./components/abb-irb-360-flexpicker.md): added Cat 0 table (all variants) and Cat 1 Wash Down values read from graphs (1/1130, 3/1130); removed the stopping-data TODO.
+- [primary — brief](./projects/2026-tbd-primary/brief.md): safety risk updated with sourced stopping data.
+- Open follow-ups: ISO 13855 / 13849 sources for safety distances and PL; OmniCore safety (speed supervision) option.
+
+## 2026-11-28: Stopping-distance images for IRB 1200 added
+
+- [3HAC048645-001 Rev AF](./external-sources/abb-robot-stopping-distances-3hac048645-001-revAF/index.md): added the 36 IRB 1200 graphs. Images now present for front matter, IRB 1200, IRB 360, IRB 365, IRB 390 (80 of 978). Other chapters carry a "not ingested yet" note; add their graphs when needed.
+
+## 2026-11-28: Check valve added to gripper CAD
+
+- Added blow-off check valve 0115314 on the QC90-B gripper side of all three grippers in SolidCraft; interference and clearance checked; saved as new versions (1L2L v12, 3L2/4L v6, 5L6L v12).
+- Files touched: [research/hul-pouch-case-packer](./research/hul-pouch-case-packer.md)
+- Open follow-ups: 0.5 mm clearance to U bracket (wrench access), blow-line fitting in valve outlet not yet modelled
+
+## 2026-11-28: Check valve moved to opposite QC90 port
+
+- Moved the blow-off check valve on all three grippers to the opposite QC90-B gripper-side port (-X, 175 deg) so it stays inside the pouch envelope in top view during place; re-checked clearances (0.5 mm to U bracket, 2.3 mm to QC90-A, no new interference); saved over 1L2L v12, 3L2/4L v6, 5L6L v12.
+- Open follow-ups: HUL project page to be recreated under projects/ (pending user OK)
+
+## 2026-11-28: Check valve seated on its shoulder face
+
+- Re-mated the check valve on all three grippers using the valve's flat shoulder face (user-selected) against the QC90-B port face: valve moved 0.5 mm outward; only overlap left is the thread in the port (57 mm3); clearances unchanged. Saved 1L2L v12, 3L2/4L v6, 5L6L v12.
+
+## 2026-11-28: Approval rule for playbooks, mindset, articles
+
+- Added §6 "Protected folders: ask me first" to [Agent rules](./AGENTS.md): no create/edit/move/delete in playbooks/, mindset/ or articles/ without my explicit approval of the specific change. Bookkeeping is now §7; its playbook-update step and the §3 mindset line now say "propose".
+- Earlier agent edits made today before this rule, pending my review: [CAD workflow rules](./playbooks/cad-workflow-rules.md) (new) and two edits to [How I think](./mindset/how-i-think.md) (CAD default, incremental-growth preference).
+
+## 2026-11-28: Earlier protected-folder edits approved
+
+- I approved keeping [CAD workflow rules](./playbooks/cad-workflow-rules.md) (stays `status: draft` until used on a real job, per Agent rules §5) and both edits to [How I think](./mindset/how-i-think.md).
+
+## 2026-11-28: HUL gripper bought-out parts BOM
+
+- Built a BOM of gripper and robot-side bought-out parts from the SolidCraft models (1L2L v12, 3L2/4L v6, 5L6L v12) as a Claude Sheet: https://claude.ai/artifact/2Lsd3nXEPXgfF6QNVfD18P
+- Open follow-ups: cup maker, M8 screw length mismatch, plug/QSL overlap, check-valve outlet fitting
+
+## 2026-11-28: HUL gripper line changed to 12 mm
+
+- Valve-to-QC90 lines changed from 16 mm to 12 mm (max 3 m): about 0.33 bar drop at 665 Nl/min, about 5.2 bar left at the 5L/6L ejectors versus about 4.3 bar needed, and half the dead volume. Robot-side fitting list in the BOM Sheet updated (https://claude.ai/artifact/2Lsd3nXEPXgfF6QNVfD18P).
+
+## 2026-11-28: HUL robot-side gripper lines changed to QSLV6 + 8 mm
+
+- Vacuum valve port 2 gets QSLV6-G1/4-8 (5 equal 8 mm lines to QC90-A, 1 plugged; ~0.07 bar over 3 m); blow valve gets QS-G1/4-8 with one 8 mm line. Replaces the 12 mm line and Y-chain (which starved the last two ejectors by ~0.05-0.1 bar). 10 mm lines checked and rejected (~0.02 bar gain, bulkier). BOM Sheet robot-side tab updated.
