@@ -117,3 +117,16 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-11-28: HUL robot-side gripper lines changed to QSLV6 + 8 mm
 
 - Vacuum valve port 2 gets QSLV6-G1/4-8 (5 equal 8 mm lines to QC90-A, 1 plugged; ~0.07 bar over 3 m); blow valve gets QS-G1/4-8 with one 8 mm line. Replaces the 12 mm line and Y-chain (which starved the last two ejectors by ~0.05-0.1 bar). 10 mm lines checked and rejected (~0.02 bar gain, bulkier). BOM Sheet robot-side tab updated.
+
+## 2026-11-30: CAD rules from the CH9600 channel job
+
+- Added to [CAD workflow rules](playbooks/cad-workflow-rules.md): sheet-metal nesting (check blanks fit standard sheets; at least 10 mm trim margin) and vendor drawing rules (associative-only content, labelled views, scaled to fill, flat-pattern sheet with bend table, cut-only laser DXF, vendor package contents).
+- Key rule set by Nimish: nothing goes on a drawing that doesn't update from the 3D model, so drawings stay interchangeable with the manual CAD workflow.
+
+## 2026-11-30: More drawing rules (CH2990)
+
+- Added to [CAD workflow rules](playbooks/cad-workflow-rules.md): view labels go below the view; build views by projection from one base view (iso, detail, section from those); don't repeat title-block information in notes or labels.
+
+## 2026-11-30: Placeholder files for empty folders
+
+- Added a README.md placeholder to each folder that had no content (articles/ and its 8 discipline subfolders, lessons/, research/) so git keeps them and other devices sync without errors.

@@ -94,6 +94,26 @@ From [decision 0002](../decisions/0002-solidcraft-concept-solidworks-final.md). 
 - [ ] Record the change (what, why, who asked) in the project notes.
 - [ ] Anything sent out is copied to `05-Outgoing/` with date and recipient.
 
+## Sheet metal: blank size and nesting
+
+From the CH9600 channel job (2026-11-30). Approved by Nimish.
+
+- [ ] Before you fix flange sizes, check that the developed blank nests on a standard sheet (1500 × 3000 or 1250 × 2500). Count how many blanks fit across the sheet. Trimming a flange a little can halve the sheet count: on CH9600, cutting the lip from 25 to 23 mm put two blanks on one 1500-wide sheet.
+- [ ] Keep at least 10 mm of trim margin per sheet across the nest. Less than that (2.15 mm on CH9600 before the change) only works with a common-line cut and perfectly square sheet edges.
+
+## Drawings for vendors
+
+Approved by Nimish (2026-11-30).
+
+- [ ] **Everything on a drawing must update from the 3D model.** Manual edits and model changes happen all the time, and everyone assumes the drawing follows the model. Leave out any dimension, leader, table or note that won't update with the CAD. That includes dimensions drawn on a sheet sketch and bend tables or hole positions typed in as fixed text. If the CAD tool can't make an item associative, leave it off the drawing and carry it in the DXF or the model instead.
+- [ ] Label every view with its name and scale, for example "FRONT VIEW (SCALE 1:7)". Every label goes **below** its view, never above. Use the CAD tool's own view labels (they update with the view) and move them below; type a label only where the tool gives the view none.
+- [ ] Build views by projection: place one base view, then project the other orthographic views from it and make isometric, detail and section views from those. Projected views stay aligned and related, which gives the drawing context.
+- [ ] Don't repeat information: anything the title block already shows (material, mass, scale, drawn-by, date, revision) stays out of the notes and view labels.
+- [ ] Scale and place views to fill the sheet. Keep dimensions and notes clear of the views, the title block and each other. Render the sheet and check it before delivery.
+- [ ] Give each sheet-metal part its own flat-pattern sheet: bend lines, a label on each bend (number, angle, direction, radius, centreline position) and a bend table with the bend sequence and flange heights. All of it must be associative, per the first rule above.
+- [ ] The laser shop gets a separate DXF with cut geometry only: no text, bend lines or sheet border, all parts nested on standard sheets.
+- [ ] The vendor package is a drawing PDF, a DXF per part, nested-sheet DXFs and the cut-only laser DXF.
+
 ## Safety
 
 - Guard, fence and light-curtain positions in CAD are not proof of safety distances. Check them against the standards (ISO 13855 / ISO 13857) (TODO: needs source) and record them in the project risk assessment.
