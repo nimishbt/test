@@ -25,7 +25,7 @@ tags: [playbook, cad, data-management, google-drive]
 ## Inputs
 
 - Manufacturer part number (full order code, not the family)
-- Project number and folder (`projects/<YYYY>-<client>-<name>/`)
+- Project number and folder (`projects/<project-number>/`)
 - Client CAD or drawing standard, if any
 
 ## Drive structure
@@ -96,7 +96,7 @@ From [decision 0002](../decisions/0002-solidcraft-concept-solidworks-final.md). 
 
 ## Sheet metal: blank size and nesting
 
-From the CH9600 channel job (2026-11-30). Approved by Nimish.
+From a sheet-metal channel job (2026-11-30). Approved by Nimish.
 
 - [ ] Before you fix flange sizes, check that the developed blank nests on a standard sheet (1500 × 3000 or 1250 × 2500). Count how many blanks fit across the sheet. Trimming a flange a little can halve the sheet count: on CH9600, cutting the lip from 25 to 23 mm put two blanks on one 1500-wide sheet.
 - [ ] Keep at least 10 mm of trim margin per sheet across the nest. Less than that (2.15 mm on CH9600 before the change) only works with a common-line cut and perfectly square sheet edges.

@@ -25,7 +25,7 @@ This knowledge base is my long-term engineering memory for automation projects (
 | Raw datasheets, manuals, standards excerpts, vendor pages, client specs | [external-sources](./external-sources/) | `clip` |
 | Investigations, comparisons, sizing studies not yet decided | [research](./research/) | `research-log` |
 | Settled, source-cited knowledge, by discipline | [articles](./articles/) `/electrical` `/mechanical` `/controls` `/robotics` `/vision` `/pneumatics` `/safety` `/systems` | `article` |
-| A project (one subfolder each: `projects/<YYYY>-<client>-<name>/`) | [projects](./projects/) | `project-brief`, `risk-assessment`, `commissioning-log`, `retrospective` |
+| A project (one subfolder each, named by project number only: `projects/<project-number>/`, e.g. `projects/CG000126/`; the project name goes in each file's `project_name:` frontmatter. A project without a number waits in its current folder until it gets one) | [projects](./projects/) | `project-brief`, `risk-assessment`, `commissioning-log`, `retrospective` |
 | Components and products I've used or evaluated | [components](./components/) | `component` |
 | Engineering choices with reasoning | [decisions](./decisions/) (`NNNN-title`) | `decision` |
 | Field failures, surprises, wins | [lessons](./lessons/) (`YYYY-MM-DD-slug`) | `lesson` |

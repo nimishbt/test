@@ -130,3 +130,31 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-11-30: Placeholder files for empty folders
 
 - Added a README.md placeholder to each folder that had no content (articles/ and its 8 discipline subfolders, lessons/, research/) so git keeps them and other devices sync without errors.
+
+## 2026-11-30: CG000126 project added
+
+- New [CG000126 brief](projects/2026-tbd-channel-2990/brief.md): CH2990 lipped channel (current), the 9600 spliced version it replaced, the beam and splice checks, the 10 mm plate comparison, nesting and material-use findings, files and open items.
+
+## 2026-11-30: CG000126 = HUL pouch case packer; channel project renamed
+
+- Correction: CG000126 is the HUL pouch case packer, not the channel job. Renamed the channel brief to [projects/2026-tbd-channel-2990](projects/2026-tbd-channel-2990/brief.md) and removed the project code from it.
+- New [CG000126 HUL pouch case packer brief](projects/CG000126/brief.md), rebuilt from earlier chats and Claude memory (the old research/hul-pouch-case-packer page no longer exists): robot cell geometry, grippers, pneumatic circuit, line sizing, transfer mechanism sizing, conveyors, reviews and open items.
+
+## 2026-11-30: Channel project page removed
+
+- Deleted projects/2026-tbd-channel-2990 at Nimish's request. The rules it produced stay in [CAD workflow rules](playbooks/cad-workflow-rules.md), with the dead link removed.
+
+## 2026-11-30: CG000126 transfer mechanism note
+
+- New [transfer mechanism note](projects/CG000126/transfer-mechanism.md) under CG000126: final Festo axis BOM (Ax1/Ax2/Ax5, parallel kits on all three), latest Ax5 geometry (R 421.5, ESBF-BS-100-650-40P, motor above cylinder), DAMS-at-kit layout at 100 mm floor clearance with performance table, trunnion and rod-eye options studied, accessories, UCP210 flange bolt check, pouch-bed friction and 5WL/6WL texture findings, open items.
+- [CG000126 brief](projects/CG000126/brief.md) transfer-mechanism section updated: replaced the uncertain R420 line with the latest Ax5 configuration and a link to the note.
+
+## 2026-11-30: Ax5 geometry image and CG details
+
+- Added a redrawn Ax5 geometry image (images/ax5-geometry-dams-100mm.svg) and a CG table (catalogue vs CAD mass, SolidWorks CG, side-load model CG) to the [transfer mechanism note](projects/CG000126/transfer-mechanism.md).
+
+## 2026-11-30: Project folders named by project number
+
+- New rule from Nimish: folders under projects/ are named by project number only; the project name goes in `project_name:` frontmatter. Updated [AGENTS](AGENTS.md) and [CAD workflow rules](playbooks/cad-workflow-rules.md).
+- Moved the HUL brief to [projects/CG000126](projects/CG000126/brief.md) and added `project_name: HUL pouch case packer`.
+- primary (projects/2026-tbd-primary) stays as is until it has a project number.
