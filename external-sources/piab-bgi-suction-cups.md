@@ -29,3 +29,10 @@ Key: lip (BGI63-2S50 / BGI80S50) . bellows (B1 short / B3 long) . support S1 . f
 - B3 vs B1: same force, 2.5-3.4x stroke, +24-31 mm height, ~2x internal volume (slower evacuation / blow-off).
 - Lip moves by the stroke toward the cup support when compressed; CAD models show the free state. Pouch gripper models get a compressed-lip marker driven by a Stroke parameter (2026-12-03).
 - Gripper usage (CG000126): PG-1L2L = 2 x 80 B1; PG-3L4L = 63 B3 + 80 B1 (x2).
+
+## Gripper usage and compressed-lip markers (2026-12-03)
+- PG-1L2L v13: 2 x 80 B1, tilt 8 deg. Markers: Lip compressed 80 B1 A/B.
+- PG-3L4L v7 (3L2_4L): 63 B3 + 2 x 80 B1, tilt 13 deg. Markers: Lip compressed 63 B3, 80 B1 mid/rear.
+- PG-5L6L v13: 1 x 80 B3 (thin end) + 4 x 63 B1, tilt 12 deg. Markers: Lip compressed 80 B3, 63 B1 front/rear +-Y.
+- Marker = 0.5 mm disc (LipMarkT), lip OD, bottom face at compressed rim plane = free rim + Stroke along cup axis; own component, BOM type reference. Rim points are fixed numbers measured from the lip models, so re-place markers if tilt or cup position changes. Params: Stroke80B1 10, Stroke80B3 34.1, Stroke63B1 7.8, Stroke63B3 25, LipTilt.
+- In mixed rows the cups do not share a stroke: on a flat face the shorter-stroke cups bottom out first (e.g. 5L6L: 63 B1 at 7.8 mm vs 80 B3 34.1 mm).
