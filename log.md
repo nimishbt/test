@@ -158,3 +158,5 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - New rule from Nimish: folders under projects/ are named by project number only; the project name goes in `project_name:` frontmatter. Updated [AGENTS](AGENTS.md) and [CAD workflow rules](playbooks/cad-workflow-rules.md).
 - Moved the HUL brief to [projects/CG000126](projects/CG000126/brief.md) and added `project_name: HUL pouch case packer`.
 - primary (projects/2026-tbd-primary) stays as is until it has a project number.
+
+- 2026-12-03: Added [[projects/CG000126/pouch-grippers]] (draft) — gripper design state, payload checks, drawings, open items from Claude chat.
