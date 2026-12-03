@@ -45,7 +45,23 @@ Robot data sheets PG-xxx-000 (A3, 2 sheets, text sized for A4 print): 1L2L v11, 
 ## Reach
 CG000126-RCH-001 R2: worst case pouch against far belt edge — 1 L window 772 → 335 mm (0.63 s vs 1.5 s cycle, tight), 5/6 L 706 → 554 mm. Suggested (not decided): side guides ±25 mm or moved robot (RCH-002).
 
+## Error fixes and tilt interference checks (Claude chat, 23 Nov 2026)
+Method: rotate plate + cups + ejectors + fittings (+ pouches where they are occurrences) about the pivot axis (Y) by ±2.5°, move the M4 lock screws to the matching U hole, run `inspect.interference`, then reverse the moves exactly. +angle about +Y lowers the tilt on all three grippers.
+
+| Gripper | Feature errors fixed | Lock tap → U hole offset | Result at the 3 tilts |
+|---|---|---|---|
+| 1L/2L v10 → v11 | Thread1 (M4 pivot + 3 lock taps) lost its face reference; re-picked 8 faces | 0.000 mm | Clear at 5.5 / 8 / 10.5° |
+| 3.2L/4L v3 → v4 | M4 thread feature (272) lost its pivot face; re-picked 8 faces (before Move 296) | ≤ 0.06 mm (inside Ø4.3) | Clear at 10.5 / 13 / 15.5° (pouches only at 13°: they are fixed root bodies) |
+| 5L/6L v8 | Thread1 moved to timeline end and re-pointed to plate v3; Thread2 suppressed (obsolete clamp bridge); old v3 window cut suppressed | exact | Clear at 9.5 / 12 / 14.5°, both cup positions A and B |
+
+- Thread features lose their face picks every time the tapped holes are edited — re-pick after any hole/plate change.
+- Overlaps left in every report are intended: screws in tapped holes, M4×20 into 80 ejectors (3L4L), QSL and G3/8 fittings in ejector ports, vendor-internal parts, the two alternate pouch SKUs.
+- Not checkable (SolidCraft solid check fails on vendor STEP): pouch vs cup lip, QC90-A vs QC90-B, 63 ejector vs its cup fitting (3L4L).
+- 3L4L: 8 suppressed pivot/lock screw joints still reference old hole faces — harmless while suppressed.
+- 5L6L: M8×16 12.9 flange screw gives 10.5 mm thread engagement; 80 ejector M4×8 gives only ≈ 4.2 mm engagement (consider M4×10 after checking VGS4005 thread depth); holes 5.95 mm from bend; stale parameter Spacer63H = 8.5; vacuum holding ≈ 1050 N at −60 kPa → ≤ 40 m/s² horizontal at SF 2, μ 0.5.
+
 ## Open items
-- Plugs in ejector side ports where QSL fittings go (1L2L, 3L4L, 5L6L 80) — suppress?
+- Plugs in ejector side ports where QSL fittings go (1L2L ×2, 3L4L ×3, 5L6L 80) — modelled in the same G1/8 port as the QSL (260 mm³ overlap each); proposal: suppress them. Awaiting Rocky.
 - 1L2L/3L4L flange screws to M8×16 12.9.
+- 5L6L 80 ejector screws M4×8 → M4×10 (verify VGS4005 thread depth).
 - Verify ABB flange thread depth + dowel position; tool0 X direction; weigh real pouches; LoadIdentify; RobotStudio checks.

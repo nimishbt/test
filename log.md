@@ -160,3 +160,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - primary (projects/2026-tbd-primary) stays as is until it has a project number.
 
 - 2026-12-03: Added [[projects/CG000126/pouch-grippers]] (draft) — gripper design state, payload checks, drawings, open items from Claude chat.
+
+## 2026-12-03: Gripper error fixes and tilt checks
+
+- [Pouch grippers note](projects/CG000126/pouch-grippers.md): added the thread-feature fixes (1L2L v11, 3L4L v4, 5L6L v8), interference results at all three lock tilts for each gripper, what can't be checked, 5L6L screw-engagement and holding figures, and updated open items (QSL-port plugs, M4×10 on 5L6L 80 ejector).
