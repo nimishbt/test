@@ -162,4 +162,5 @@ Project code CG000126 (also called HUL Ph2 case packer, TJ-2 line, HC Liquids). 
 ## Related
 
 - [IRB 390 stopping distances](../../external-sources/abb-robot-stopping-distances-3hac048645-001-revAF/19_IRB_390.md)
+- [ABB IRB 390 FlexPacker component page](../../components/abb-irb-390-flexpacker.md) (spec 3HAC066568-001 Rev J, load diagram)
 - [CAD workflow rules](../../playbooks/cad-workflow-rules.md)

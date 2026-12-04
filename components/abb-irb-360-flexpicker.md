@@ -201,7 +201,7 @@ None yet. Used in [primary](../projects/2026-tbd-primary/brief.md) (concept).
 ## Alternatives
 
 - ABB IRB 365 (5-axis, 1.5 kg) — IP54 per public catalogue, so not washdown (not ingested).
-- ABB IRB 390 FlexPacker (up to 15 kg) — not ingested.
+- [ABB IRB 390 FlexPacker](abb-irb-390-flexpacker.md) (up to 15 kg, IRC5, IP67).
 
 ## Verdict
 

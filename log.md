@@ -170,3 +170,10 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-12-04: IRB 390 product spec ingested
 
 - Ingested ABB product specification IRB 390 FlexPacker (IRC5), 3HAC066568-001 Rev J, verbatim into [external-sources/abb-irb390-irc5-3hac066568-001-revJ](external-sources/abb-irb390-irc5-3hac066568-001-revJ/index.md): 7 section files, full spec and 27 figures (load diagrams 15/10 kg, dimensions, tool flanges, base fastening, working range). Same layout and frontmatter as the IRB 360 spec, tagged to CG000126.
+
+## 2026-12-04: IRB 390 component page
+
+- New [ABB IRB 390 FlexPacker](components/abb-irb-390-flexpacker.md) component page from the 3HAC066568-001 Rev J spec: variants, working range, load diagram 15/1300 read off fig_11, extra arm loads, TCP acceleration, ISO 9283, cycle times, foundation loads and fastening, options, Cat 0 stopping data. `used_in` CG000126.
+- IRB 360 page: Alternatives now links to the IRB 390 page.
+
+- [CG000126 brief](projects/CG000126/brief.md): added a link to the IRB 390 component page.
