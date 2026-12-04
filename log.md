@@ -195,3 +195,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-12-04: CAD assembly and machine architecture rules
 
 - Added an assembly and machine architecture checklist to [CAD workflow rules](./playbooks/cad-workflow-rules.md): functional assembly structure, datums and interfaces, poka yoke, part and bought-out item standardization, GMP/GDP traceability, assembly review and safety review boundaries.
+
+## 2026-12-04: Basic structural frame checks added to CAD rules
+
+- Added a starter structural frame assembly checklist to [CAD workflow rules](./playbooks/cad-workflow-rules.md): fabrication/function/appearance balance, design loads, strength/stiffness/stability, connection and anchorage checks, installation interfaces, and standard profiles/details.
