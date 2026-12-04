@@ -30,24 +30,19 @@ tags: [playbook, cad, data-management, google-drive]
 
 ## Assembly and machine architecture
 
-- [ ] Define the machine purpose, process flow, operating states, interfaces and known constraints. Record assumptions and unresolved inputs before modelling.
-- [ ] Organize the top-level assembly by function. Separate stations, modules, utilities, guarding and operator interfaces so each can be reviewed and revised independently.
-- [ ] Define a consistent machine coordinate system and datum scheme. Locate modules from stable reference datums; avoid positioning critical parts through long chains of incidental geometry.
-- [ ] Design interfaces deliberately: mounting faces, locating features, fasteners, cable and hose routes, access space and service clearances. Check that modules can be assembled, adjusted, removed and maintained.
-- [ ] Apply poka yoke where practical. Use asymmetric patterns, keyed interfaces, unique connectors or other features that make incorrect assembly difficult or obvious. Record remaining orientation or configuration risks.
-- [ ] Standardize components where function and requirements allow. Reuse the same part across the machine and prefer common bought-out items to reduce spare-part variety and simplify procurement and maintenance. Check that standardization preserves fit, performance, safety and serviceability.
-- [ ] Keep the model and released drawings or records clear and traceable. Use controlled names, revisions, units and explicit design intent. Keep the CAD model consistent with released records and make changes reviewable to support GMP and GDP practices.
-- [ ] Review the complete assembly for collisions, missing or duplicated parts, access and service needs, and interfaces to adjacent equipment. Record decisions and open issues rather than hiding them in geometry.
-- [ ] Flag safety-related design questions for qualified review. A CAD model alone does not demonstrate that safeguarding is adequate .
+1. Define machine function, interfaces, constraints, and coordinate system.
+2. Structure the top-level assembly by function; use clear datums and interfaces.
+3. Check assembly, access, adjustment, maintenance, and collision clearance.
+4. Use poka yoke and standardize parts and bought-out items where requirements allow.
+5. Keep models and release records traceable; flag safety questions for review.
 
 ## Structural frame assembly
 
-- [ ] Balance function, ease of fabrication and appearance. Aim for a frame that is practical to build, assemble, adjust and maintain without adding complexity that has no clear benefit.
-- [ ] Record the supported equipment, expected loads, relevant operating load cases, and any assumptions or missing inputs.
-- [ ] Check the load path and assess member strength, stiffness/deflection, and stability, including buckling where relevant. Check that frame movement will not interfere with machine alignment or function. Record the inputs, material properties, method, results, and design margin.
-- [ ] Check joints, fasteners, welds, and anchorage for the loads they transfer. Allow access for fabrication and assembly; account for weld distortion or post-weld machining where these could affect fit or alignment.
-- [ ] Check the base and installation interfaces for support, leveling, and anchoring. Keep adjustment points accessible and define reference datums for installation and module alignment.
-- [ ] Prefer standard profiles, repeated member sizes, and reusable connection details when they meet the requirements. Clearly identify materials, profiles, member lengths, joint details, and critical dimensions in the fabrication package.
+1. Balance function, fabrication, appearance, and maintenance.
+2. Record supported equipment, loads, and assumptions.
+3. Check load path, member strength, stiffness, stability, joints, and anchoring.
+4. Confirm leveling, installation datums, and alignment with machine modules.
+5. Prefer standard profiles and make fabrication details clear.
 
 ## Drive structure
 
