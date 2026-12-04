@@ -203,3 +203,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-12-04: Unreviewed frame checklist draft removed
 
 - Removed the structural frame assembly checklist from [CAD workflow rules](./playbooks/cad-workflow-rules.md) pending user review of the proposed wording.
+
+## 2026-12-04: Structural frame checklist approved and added
+
+- Added the user-reviewed starter rules for structural frame assembly to [CAD workflow rules](./playbooks/cad-workflow-rules.md): fabrication/function/appearance balance, load cases, member checks, connections, installation interfaces, and standard profiles.

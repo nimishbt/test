@@ -40,6 +40,15 @@ tags: [playbook, cad, data-management, google-drive]
 - [ ] Review the complete assembly for collisions, missing or duplicated parts, access and service needs, and interfaces to adjacent equipment. Record decisions and open issues rather than hiding them in geometry.
 - [ ] Flag safety-related design questions for qualified review. A CAD model alone does not demonstrate that safeguarding is adequate.
 
+## Structural frame assembly
+
+- [ ] Balance function, ease of fabrication and appearance. Aim for a frame that is practical to build, assemble, adjust and maintain without adding complexity that has no clear benefit.
+- [ ] Record the supported equipment, expected loads, relevant operating load cases, and any assumptions or missing inputs.
+- [ ] Check the load path and assess member strength, stiffness/deflection, and stability, including buckling where relevant. Check that frame movement will not interfere with machine alignment or function. Record the inputs, material properties, method, results, and design margin.
+- [ ] Check joints, fasteners, welds, and anchorage for the loads they transfer. Allow access for fabrication and assembly; account for weld distortion or post-weld machining where these could affect fit or alignment.
+- [ ] Check the base and installation interfaces for support, leveling, and anchoring. Keep adjustment points accessible and define reference datums for installation and module alignment.
+- [ ] Prefer standard profiles, repeated member sizes, and reusable connection details when they meet the requirements. Clearly identify materials, profiles, member lengths, joint details, and critical dimensions in the fabrication package.
+
 ## Drive structure
 
 ```text
