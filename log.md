@@ -184,3 +184,10 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Files touched: [external-sources/festo-qs-and-manifolds/index](./external-sources/festo-qs-and-manifolds/index.md), [festo_qs_series](./external-sources/festo-qs-and-manifolds/festo_qs_series.md), [festo_distributors_manifolds](./external-sources/festo-qs-and-manifolds/festo_distributors_manifolds.md)
 - Sources ingested: [festo-qs-and-manifolds](./external-sources/festo-qs-and-manifolds/index.md)
 - Open follow-ups: origin not stated, several values differ from the Festo Guide 2024/10 (QSLV6 sizes, FR-4 outlets, QSQ outlets)
+
+## 2026-12-04: Ingested SMC One-touch Fittings catalogs
+
+- Saved the user-uploaded zip verbatim (frontmatter added): 29 Markdown files + 261 page images, in 4 series folders: KS/KX rotary, KM manifolds, KQB2 metal, KQ2 one-touch.
+- Files touched: [external-sources/smc-one-touch-fittings/README](./external-sources/smc-one-touch-fittings/README.md), [KQ2 overview](./external-sources/smc-one-touch-fittings/04_KQ2_One_Touch_Fittings/00_overview_and_index.md), [KQB2 README](./external-sources/smc-one-touch-fittings/03_KQB2_Metal_Fittings/README.md)
+- Sources ingested: [smc-one-touch-fittings](./external-sources/smc-one-touch-fittings/README.md)
+- Open follow-ups: SMC is an alternative vendor; CG000126 stays on Festo QS/NPQP, so no conflicts with existing decisions.
