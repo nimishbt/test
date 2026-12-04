@@ -38,7 +38,7 @@ tags: [playbook, cad, data-management, google-drive]
 - [ ] Standardize components where function and requirements allow. Reuse the same part across the machine and prefer common bought-out items to reduce spare-part variety and simplify procurement and maintenance. Check that standardization preserves fit, performance, safety and serviceability.
 - [ ] Keep the model and released drawings or records clear and traceable. Use controlled names, revisions, units and explicit design intent. Keep the CAD model consistent with released records and make changes reviewable to support GMP and GDP practices.
 - [ ] Review the complete assembly for collisions, missing or duplicated parts, access and service needs, and interfaces to adjacent equipment. Record decisions and open issues rather than hiding them in geometry.
-- [ ] Flag safety-related design questions for qualified review. A CAD model alone does not demonstrate that safeguarding is adequate.
+- [ ] Flag safety-related design questions for qualified review. A CAD model alone does not demonstrate that safeguarding is adequate .
 
 ## Structural frame assembly
 
