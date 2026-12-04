@@ -77,3 +77,7 @@ Designed to transfer compressed air or vacuum from stationary machine frames int
 ### KM Series Multi-Tube Connectors
 * Consolidates **2 to 22 individual pneumatic tubes** (3 mm, 4 mm, or 6 mm OD) into a single keyed, quick-disconnect plug and socket assembly.
 * Eliminates cross-connection errors during tool changes, cabinet door disconnects, or modular machine transport.
+
+### QSP / QSPK Cartridge Manifold Inserts
+* Drop-in push-in cartridges (`QSP10`, `QSP14`, `QSPK`) pressed directly into custom machined manifold plates or Festo valve terminals (**VTSA**, **VTUS**, **MPA-S**).
+* Available in straight, 90° elbow (`QSPLK`), and double-outlet configurations.

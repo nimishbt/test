@@ -177,3 +177,10 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - IRB 360 page: Alternatives now links to the IRB 390 page.
 
 - [CG000126 brief](projects/CG000126/brief.md): added a link to the IRB 390 component page.
+
+## 2026-12-04: Ingested Festo QS and distributors reference notes
+
+- Saved the user-uploaded zip verbatim: 2 Markdown notes + 4 illustrations.
+- Files touched: [external-sources/festo-qs-and-manifolds/index](./external-sources/festo-qs-and-manifolds/index.md), [festo_qs_series](./external-sources/festo-qs-and-manifolds/festo_qs_series.md), [festo_distributors_manifolds](./external-sources/festo-qs-and-manifolds/festo_distributors_manifolds.md)
+- Sources ingested: [festo-qs-and-manifolds](./external-sources/festo-qs-and-manifolds/index.md)
+- Open follow-ups: origin not stated, several values differ from the Festo Guide 2024/10 (QSLV6 sizes, FR-4 outlets, QSQ outlets)
