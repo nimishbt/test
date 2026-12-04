@@ -7,7 +7,7 @@ tags:
   - EOAT
   - IRB390
 title: CG000126 pouch grippers — design state, checks, drawings
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 # CG000126 pouch grippers — design state (Dec 2026)
 
@@ -17,8 +17,10 @@ Part of [[projects/CG000126/brief]]. Robot ABB IRB 390-15/1300 (tool flange Ø10
 | Gripper | Model | Cups | Tilt (locks) | Gripper mass |
 |---|---|---|---|---|
 | 1L/2L | gripper_1L_2L_v11 | 2 × Piab BGI80S50 B1 Ø80 | 8° (5.5/8/10.5) | 2.04 kg |
-| 3.2L/4L | gripper_3L2_4L_v5 | 2 × Ø80 B1 + 1 × BGI63-2S50 B3 | 13° (10.5/13/15.5) | 2.59 kg |
-| 5L/6L | gripper_5L_6L_v11 | 1 × BGI80S50 B3 + 4 × BGI63-2S50 B1 | 12° (9.5/12/14.5) | 3.35 kg |
+| 3.2L/4L | gripper_3L2_4L_v8 (4 Dec 2026) | 2 × Ø80 B1 + 1 × BGI63-2S50 B3 | 13° (10.5/13/15.5) | 2.56 kg |
+| 5L/6L | gripper_5L_6L_v15 (4 Dec 2026) | 1 × BGI80S50 B3 + 4 × BGI63-2S50 B1 | 12° (9.5/12/14.5) | 3.29 kg |
+
+Intermediate saves: 3L4L v6, v7 (pre-session), 5L6L v12–v14. Design rule from Rocky (4 Dec 2026): match cups at the **compressed** lip plane (under vacuum), not the free lip. All cutouts and trim corners get corner radii.
 
 Common build: Al adapter Ø100×14 (spigot Ø56 g6, dowel Ø8×16) → Gimatic QC90 (A: 3 × M6×16, B: 6 × M4×8 + washer) → sheet-metal inverted U (MS) → tilting cup plate (3 mm MS) on pivot + M4 lock screws in tapped plate holes. One Piab VGS4005 ejector per cup; blow-off via Festo QSL-G1/8-6 in a spare G1/8 vacuum port, Ø6 tube. Lip-to-lip gap 10 mm on all grippers.
 
@@ -60,8 +62,35 @@ Method: rotate plate + cups + ejectors + fittings (+ pouches where they are occu
 - 3L4L: 8 suppressed pivot/lock screw joints still reference old hole faces — harmless while suppressed.
 - 5L6L: M8×16 12.9 flange screw gives 10.5 mm thread engagement; 80 ejector M4×8 gives only ≈ 4.2 mm engagement (consider M4×10 after checking VGS4005 thread depth); holes 5.95 mm from bend; stale parameter Spacer63H = 8.5; vacuum holding ≈ 1050 N at −60 kPa → ≤ 40 m/s² horizontal at SF 2, μ 0.5.
 
+## Changes and checks, 4 Dec 2026 (Claude chat)
+
+### 3.2L/4L → v8
+- 12.6 mm spacers under both 80 ejectors removed; 80 ejectors (+ plugs, check valve, QSL, cups, compressed-lip markers) moved 12.6 mm along the 13° cup axis so the ejector tops sit flush on the plate underside. Note: the two 80 ejectors are one component placed twice — move only one placement set or they move twice.
+- 80 ejector screws M4×20 → M4×10 (screw part shank edited 20 → 10; ≈ 7 mm thread into VGS4005).
+- Pouch bodies had Default material (7.18 / 7.65 kg) → own materials, now 3.52 / 4.40 kg at 1.10 kg/L.
+- Checks: no timeline errors; no structural clashes (remaining overlaps = threads, reference bodies).
+- Payload: gripper 2.56 kg, CG 76.2 mm below flange, L 25.1 mm. Totals: 3.2L 6.08 kg / Z 179.2; 4L 6.96 kg / Z 187.4; 4L nominal 5.16 kg → 7.72 kg / Z 193.7 (allowed ≈ 314 mm). Pass, same as v5.
+- **Open:** measured geometry (not the marker discs) shows the 63 B3 compressed lip 13.8 mm short of the 80 B1s (free lips 1.2 mm apart; strokes 25 vs 10). The 63 ejector hangs 16.3 mm below the plate with nothing holding it (MC6S 4×10 do not reach). Options shown to Rocky: A = ≈30 mm spacer under 63 ejector (+ longer screws); B = 63 ejector flush + longer 10 mm-stroke cup (~15 mm longer). Undecided. Compressed-lip marker discs are 5–6 mm off the true planes — re-place after the fix.
+
+### 5L/6L → v15
+- 80 B3 cup moved 26.31 mm along the 12° cup axis (in its own frame) so its compressed lip is coplanar with the 63 B1s; all five compressed lips at 135.51 mm along the axis (checked).
+- Tilting plate stepped contour: upper flat lowered 26.31 mm (t 121.4 → 95.09), riser 40.5 → 14.2 mm; upper-flat hole sketches (80 bolt holes, Ø11 plug, lightening D±, pos B) moved with it.
+- 80 ejector + plugs, check valve, QSL, 4 × M4×8 + washers moved 26.31 mm along the cup axis, flush under the new upper flat, then turned 180° about the cup/port axis: body now overhangs the upper flat front edge by ≈70 mm (accepted by Rocky), 2.7 mm clear of the riser, exhaust blows forward into free air. Fixes the 63 QSL clash.
+- Bulkhead Ø19 exhaust hole removed (suppressed). Old riser window replaced.
+- Front side flanges 14.1 → 17.18 mm, bottom flush with lower-flat underside (17.19 exactly breaks the rear flange rip; 0.01 mm short). Front trim corner R10 → R5 at the new bottom.
+- Flat-pattern cut (sketch 409 / feature 410, between Unfold and Refold): Ø6 vacuum-connector + tube slot 19 mm wide (Y ±9.5), flat x −62.5…−5, all corners R1 (param d179); R5 on the 4 flange corners at the riser (arcs overlap edges 0.05 mm — exactly tangent arcs fail the boolean). 6.7 mm web left to the 80 ejector bolt holes.
+- Cleanup: obsolete pre-v3 bridge-hole cut (285) suppressed; move features renamed.
+- Checks: no errors/warnings; refold clean; no structural clashes.
+- Payload: gripper 3.29 kg, CG 88.4 mm below flange, L 22.4. Totals: 5L 8.79 kg / Z 187.4 / L 0.1; 6L 9.89 kg / Z 194.2 / L 2.2 (allowed ≈ 273 mm). Pass, ≈ v10.
+- Aluminium option (not decided): sheet parts steel 1.313 kg (plate 769, U 414, bulkhead 111, gussets 20 g). Al 3 mm −861 g; Al 4 mm (≈ equal bending stiffness) −711 g → gripper ≈ 2.58 kg; Al 5 mm −560 g. Needs 5052-H32, bend radius ≥ t, Helicoils/through-bolts for M4 lock taps, steel pivot bush, U-bracket stiffness check.
+
 ## Open items
-- Plugs in ejector side ports where QSL fittings go (1L2L ×2, 3L4L ×3, 5L6L 80) — modelled in the same G1/8 port as the QSL (260 mm³ overlap each); proposal: suppress them. Awaiting Rocky.
+- 3L4L: choose A or B for the 63 stack (unmounted ejector + 13.8 mm compressed-lip mismatch); then re-place lip markers.
+- Plugs in ejector side ports where QSL fittings go (1L2L ×2, 3L4L ×3, 5L6L ×5) — modelled in the same G1/8 port as the QSL (260 mm³ overlap each). The 5L6L 63 ejectors are one shared component and the clashing plug alternates sides, so removing it needs independent ejector components. Awaiting Rocky.
 - 1L2L/3L4L flange screws to M8×16 12.9.
-- 5L6L 80 ejector screws M4×8 → M4×10 (verify VGS4005 thread depth).
+- 5L6L 80 ejector screws M4×8 → M4×10 (≈4.2 mm engagement now; verify VGS4005 thread depth).
+- 5L6L pouch reference bodies still at the old free-lip plane (80 B3 bellow cuts into them) — move to compressed plane?
+- 3L4L tab slots / U notches have sharp corners — add R0.5 reliefs?
+- Aluminium sheet metal (4 mm) as v16?
+- Robot data sheets / tooldata `.mod` / flat DXFs need regenerating for 3L4L v8 and 5L6L v15.
 - Verify ABB flange thread depth + dowel position; tool0 X direction; weigh real pouches; LoadIdentify; RobotStudio checks.

@@ -218,3 +218,9 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Files touched: [external-sources/sick-gtb6-p4211-1052438/index](./external-sources/sick-gtb6-p4211-1052438/index.md)
 - Sources ingested: [sick-gtb6-p4211-1052438](./external-sources/sick-gtb6-p4211-1052438/index.md)
 - Open follow-ups: which project uses it not stated; no components/ page yet.
+
+## 2026-12-04: CG000126 grippers — 3L4L v8 and 5L6L v15
+
+- Recorded the session's gripper changes, checks, payload results and open decisions in [pouch grippers](./projects/CG000126/pouch-grippers.md): 3L4L spacers removed + M4×10 screws + pouch mass fix; 5L6L 80 cup/ejector lowered 26.31 mm, plate step lowered, ejector turned 180°, flush front flanges, flat-pattern connector slot and R5 corners.
+- Files touched: [projects/CG000126/pouch-grippers](./projects/CG000126/pouch-grippers.md)
+- Open follow-ups: 3L4L 63 stack option A/B; port plugs; 5L6L M4×10; aluminium v16; data sheets and DXFs to regenerate.
