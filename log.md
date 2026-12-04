@@ -166,3 +166,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - [Pouch grippers note](projects/CG000126/pouch-grippers.md): added the thread-feature fixes (1L2L v11, 3L4L v4, 5L6L v8), interference results at all three lock tilts for each gripper, what can't be checked, 5L6L screw-engagement and holding figures, and updated open items (QSL-port plugs, M4×10 on 5L6L 80 ejector).
 
 - 2026-12-03: Added [[external-sources/piab-bgi-suction-cups]] (BGI63/80, B1/B3 data). Pouch grippers: compressed-lip marker discs added -> PG-1L2L v13, PG-3L4L v7, PG-5L6L v13.
+
+## 2026-12-04: IRB 390 product spec ingested
+
+- Ingested ABB product specification IRB 390 FlexPacker (IRC5), 3HAC066568-001 Rev J, verbatim into [external-sources/abb-irb390-irc5-3hac066568-001-revJ](external-sources/abb-irb390-irc5-3hac066568-001-revJ/index.md): 7 section files, full spec and 27 figures (load diagrams 15/10 kg, dimensions, tool flanges, base fastening, working range). Same layout and frontmatter as the IRB 360 spec, tagged to CG000126.
