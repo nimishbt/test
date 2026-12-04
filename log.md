@@ -191,3 +191,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Files touched: [external-sources/smc-one-touch-fittings/README](./external-sources/smc-one-touch-fittings/README.md), [KQ2 overview](./external-sources/smc-one-touch-fittings/04_KQ2_One_Touch_Fittings/00_overview_and_index.md), [KQB2 README](./external-sources/smc-one-touch-fittings/03_KQB2_Metal_Fittings/README.md)
 - Sources ingested: [smc-one-touch-fittings](./external-sources/smc-one-touch-fittings/README.md)
 - Open follow-ups: SMC is an alternative vendor; CG000126 stays on Festo QS/NPQP, so no conflicts with existing decisions.
+
+## 2026-12-04: CAD assembly and machine architecture rules
+
+- Added an assembly and machine architecture checklist to [CAD workflow rules](./playbooks/cad-workflow-rules.md): functional assembly structure, datums and interfaces, poka yoke, part and bought-out item standardization, GMP/GDP traceability, assembly review and safety review boundaries.
