@@ -211,3 +211,10 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-12-04: Assembly and frame rules condensed
 
 - Replaced the detailed assembly and structural frame checklists in [CAD workflow rules](./playbooks/cad-workflow-rules.md) with the user-approved minimum versions.
+
+## 2026-12-04: Ingested SICK GTB6-P4211 sensor data sheet
+
+- Saved the user-uploaded zip verbatim (frontmatter added): 1 Markdown data sheet + 7 figures (product photo, dimensional drawing, adjustments, CD-066 wiring, characteristic curve, light spot size, sensing range).
+- Files touched: [external-sources/sick-gtb6-p4211-1052438/index](./external-sources/sick-gtb6-p4211-1052438/index.md)
+- Sources ingested: [sick-gtb6-p4211-1052438](./external-sources/sick-gtb6-p4211-1052438/index.md)
+- Open follow-ups: which project uses it not stated; no components/ page yet.
