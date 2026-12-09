@@ -7,7 +7,7 @@ tags:
   - EOAT
   - IRB390
 title: CG000126 pouch grippers — design state, checks, drawings
-updated: 2026-12-04
+updated: 2026-12-09
 ---
 # CG000126 pouch grippers — design state (Dec 2026)
 
@@ -18,9 +18,9 @@ Part of [[projects/CG000126/brief]]. Robot ABB IRB 390-15/1300 (tool flange Ø10
 |---|---|---|---|---|
 | 1L/2L | gripper_1L_2L_v11 | 2 × Piab BGI80S50 B1 Ø80 | 8° (5.5/8/10.5) | 2.04 kg |
 | 3.2L/4L | gripper_3L2_4L_v8 (4 Dec 2026) | 2 × Ø80 B1 + 1 × BGI63-2S50 B3 | 13° (10.5/13/15.5) | 2.56 kg |
-| 5L/6L | gripper_5L_6L_v15 (4 Dec 2026) | 1 × BGI80S50 B3 + 4 × BGI63-2S50 B1 | 12° (9.5/12/14.5) | 3.29 kg |
+| 5L/6L | gripper_5L_6L_v22 (9 Dec 2026) | 1 × BGI80S50 B3 + 4 × BGI63-2S50 B1 | 12° (9.5/12/14.5) | 3.29 kg (v15; not re-measured) |
 
-Intermediate saves: 3L4L v6, v7 (pre-session), 5L6L v12–v14. Design rule from Rocky (4 Dec 2026): match cups at the **compressed** lip plane (under vacuum), not the free lip. All cutouts and trim corners get corner radii.
+Intermediate saves: 3L4L v6, v7 (pre-session), 5L6L v12–v14, v16–v21. Design rule from Rocky (4 Dec 2026): match cups at the **compressed** lip plane (under vacuum), not the free lip. All cutouts and trim corners get corner radii.
 
 Common build: Al adapter Ø100×14 (spigot Ø56 g6, dowel Ø8×16) → Gimatic QC90 (A: 3 × M6×16, B: 6 × M4×8 + washer) → sheet-metal inverted U (MS) → tilting cup plate (3 mm MS) on pivot + M4 lock screws in tapped plate holes. One Piab VGS4005 ejector per cup; blow-off via Festo QSL-G1/8-6 in a spare G1/8 vacuum port, Ø6 tube. Lip-to-lip gap 10 mm on all grippers.
 
@@ -84,7 +84,28 @@ Method: rotate plate + cups + ejectors + fittings (+ pouches where they are occu
 - Payload: gripper 3.29 kg, CG 88.4 mm below flange, L 22.4. Totals: 5L 8.79 kg / Z 187.4 / L 0.1; 6L 9.89 kg / Z 194.2 / L 2.2 (allowed ≈ 273 mm). Pass, ≈ v10.
 - Aluminium option (not decided): sheet parts steel 1.313 kg (plate 769, U 414, bulkhead 111, gussets 20 g). Al 3 mm −861 g; Al 4 mm (≈ equal bending stiffness) −711 g → gripper ≈ 2.58 kg; Al 5 mm −560 g. Needs 5052-H32, bend radius ≥ t, Helicoils/through-bolts for M4 lock taps, steel pivot bush, U-bracket stiffness check.
 
+## Changes and checks, 9 Dec 2026 (Claude chat)
+
+Gripper heights (robot flange to the lip closest to the flange) set by Rocky: **1L/2L 190, 3.2L/4L 170, 5L/6L 170 mm**. Only 5L/6L done so far.
+
+### 5L/6L v16 → v22
+- **v17:** position B hole sets suppressed (features 414, 416): one hole set per vacuum generator. 80-ejector M4 holes (feature 320, d146 10 → 30) now actually cut. Ø11 port holes added at the front 63 pair. Plate front shortened 14 mm (sketches 313, 317, 321).
+- **v18:** height 177.38 → 170 mm. Robot adapter and QC90 unchanged; U side profile and pivot/lock holes moved 7.38 mm; feature 443 moves everything below the U up by `177.38 mm − GripperH`. Added sloped trim at the rear flange. The four 63 ejectors are one shared component: moving their bodies moved them ≈29 mm (once per instance); fixed by moving occurrences 87–90 in world space.
+- **v19:** rear (up) flange height reduced to the minimum for the 9.5–14.5° range: d142 43.5 → 23.1 mm. Pivot + lock tap holes (sketch 116) moved 17 mm down; U wall holes, pivot/lock screws and washers moved (3.53, −16.63 mm in X, Z). Legacy feature 130 suppressed. At v18 the gusset touched the plate at 9.5°; clear at all three angles after v19.
+- **v20:** front (down) flange d140 17.18 → 21.19 mm so the selected faces are flush on both sides.
+- **v21:** cut-outs and corners.
+  - Cut-outs A±, B±, C replaced by one centre spine slot (Rocky's choice) in the flat cut (sketch 409): ±9.5 mm wide with R5 ends, widened to ±17.5 mm behind the bulkhead with a smooth R5 flare. Webs: ≥ 5.8 mm to the bulkhead tab slots, 7.4 mm to the nearest M4 hole. Front notch (sketch 317) removed.
+  - The widening is needed because the rear 63 ejectors' QSL-G1/8-6 fittings had clashed with the plate (~150 mm³ each) once cut-out C was gone; ≥ 2 mm clear now.
+  - Corners rounded in the flat: R5 front end, R5 front-flange rear end, R5 rear-flange front-top, R3 at the pivot ear. Bulkhead tab notches kept sharp (Rocky's choice).
+  - Plate volume 81,061 → 76,722 mm³.
+- **v22:** pivot-ear corner (R7 + R3) merged into one **R10.4** corner tangent to the flange top and rear end (sketch 317 redrawn; R3 flat cuts deleted). Pivot hole sits 7 mm below the top and 10.4 mm from the rear end; ≥ 7 mm material around it; max radius from the pivot unchanged (10.9 mm). Plate volume 76,800 mm³.
+- **Checks:** no timeline errors (thread 278 re-picked after each edit). Plate + bulkhead turned about the pivot to 9.5 / 12 / 14.5°: no contact with the inverted U.
+- **Modelling notes:** SolidCraft won't fillet the outline edges of a sheet-metal body, so corners are cut in the flat (sketch 409). Exactly tangent cut arcs fail ("SMLib face has coincident edges", "cut passes … from a corner"); each arc overshoots its tangency by 1°, leaving a ≈0.001 mm step.
+
 ## Open items
+- 3.2L/4L height 178.9 → 170 mm (decided 9 Dec, not yet modelled).
+- 5L6L: corner cluster at the riser not rounded yet (first attempt with an L cut + relief circles failed to build).
+- 5L6L v22: re-run the payload check (mass, CG, inertia) and regenerate the data sheet, tooldata and flat DXF.
 - 3L4L: choose A or B for the 63 stack (unmounted ejector + 13.8 mm compressed-lip mismatch); then re-place lip markers.
 - Plugs in ejector side ports where QSL fittings go (1L2L ×2, 3L4L ×3, 5L6L ×5) — modelled in the same G1/8 port as the QSL (260 mm³ overlap each). The 5L6L 63 ejectors are one shared component and the clashing plug alternates sides, so removing it needs independent ejector components. Awaiting Rocky.
 - 1L2L/3L4L flange screws to M8×16 12.9.

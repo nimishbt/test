@@ -224,3 +224,11 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Recorded the session's gripper changes, checks, payload results and open decisions in [pouch grippers](./projects/CG000126/pouch-grippers.md): 3L4L spacers removed + M4×10 screws + pouch mass fix; 5L6L 80 cup/ejector lowered 26.31 mm, plate step lowered, ejector turned 180°, flush front flanges, flat-pattern connector slot and R5 corners.
 - Files touched: [projects/CG000126/pouch-grippers](./projects/CG000126/pouch-grippers.md)
 - Open follow-ups: 3L4L 63 stack option A/B; port plugs; 5L6L M4×10; aluminium v16; data sheets and DXFs to regenerate.
+
+## 2026-12-09: CG000126 grippers — heights 190/170/170, 5L6L v16 → v22
+
+- [Pouch grippers](./projects/CG000126/pouch-grippers.md): new "Changes and checks, 9 Dec 2026" section — one hole set per ejector, plate shortened, height 170 mm, minimum flange heights with holes moved, flush flanges, centre spine slot replacing cut-outs A±/B±/C (widened to clear the rear QSL fittings), rounded corners (tab notches kept sharp), single R10.4 pivot-ear corner, three-angle interference checks. Model table and open items updated.
+- [CG000126 brief](./projects/CG000126/brief.md): heights, 5L6L hole-set and cut-out lines, CAD file versions.
+- Files touched: projects/CG000126/pouch-grippers.md, projects/CG000126/brief.md
+- Open follow-ups: 3.2L/4L height change; 5L6L riser corners; 5L6L payload re-check, data sheet, tooldata and DXF.
+

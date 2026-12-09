@@ -69,7 +69,7 @@ Project code CG000126 (also called HUL Ph2 case packer, TJ-2 line, HC Liquids). 
 ## Grippers (EOAT)
 
 - **Three grippers, swapped on a Gimatic QC90 quick changer:** PG-1L2L, PG-3L4L (3.2 L / 4 L) and PG-5L6L.
-- **Heights:** 1L2L is 190 mm; 3.2L/4L is 170 mm; 5L/6L is 20 mm shorter than standard.
+- **Heights** (robot flange to the lip closest to the flange, set 2026-12-09): 1L/2L 190 mm, 3.2L/4L 170 mm, 5L/6L 170 mm. Details in [pouch grippers](pouch-grippers.md).
 - **Cups:** cup-to-cup lip gap is 10 mm on all grippers.
   - 1L2L: 2 x 80 mm single-fold.
   - 3L4L: 2 x 80 single-fold + 1 x 63 three-fold.
@@ -79,8 +79,8 @@ Project code CG000126 (also called HUL Ph2 case packer, TJ-2 line, HC Liquids). 
 - **Construction:**
   - Tilting plate on an inverted U bracket, tab-and-slot, with flush corner gussets.
   - Lock holes give 3 fixed tilt angles per gripper. Base tilts from photo analysis were 8 / 13 / 12 deg; 5L6L positions are 9.5 / 12 / 14.5 deg.
-  - 5L6L has alternate "position B" hole sets instead of slots (my rule: two sets of holes, no slots).
-  - 5L6L tilting plate has lightening cut-outs A±, B±, C (option 1).
+  - 5L6L: position B hole sets removed in v17; one hole set per vacuum generator (no slots).
+  - 5L6L tilting plate: cut-outs A±, B±, C replaced by one centre spine slot for tube routing (v21); all corners radiused except the tab notches.
   - Bulkhead exhaust pass-through, with flush plugs.
 - **Flange screws:** must be M8x16 grade 12.9 per the ABB spec; 8.8 was found and corrected.
 - **Clearance:** the gripper must not collide when dropping pouches into the collation unit. Check valves must sit inside the pouch envelope in the operating view, so they go on the opposite port.
@@ -92,7 +92,7 @@ Project code CG000126 (also called HUL Ph2 case packer, TJ-2 line, HC Liquids). 
   - 10 mm lines were rejected (about 0.02 bar gain, bulkier).
 - **Bought-out parts BOM:** Claude Sheet https://claude.ai/artifact/2Lsd3nXEPXgfF6QNVfD18P
 - **Open in the BOM:** cup maker, M8 screw length mismatch, plug/QSL overlap, check-valve outlet fitting.
-- **CAD files:** in `Claude\pouch_gripper`, e.g. gripper_1L_2L_v12.sc, 3L2/4L v6, 5L6L v12. Handover doc: CAD_handover_pouch_grippers.md.
+- **CAD files:** in `Claude\pouch_gripper`, e.g. gripper_1L_2L_v12.sc, 3L2/4L v8, gripper_5L_6L_v22.sc. Handover doc: CAD_handover_pouch_grippers.md.
 
 ## Pneumatic circuit (Nov 2026)
 
