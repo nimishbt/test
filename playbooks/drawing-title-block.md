@@ -28,7 +28,7 @@ Approved by Nimish (2026-12-10), first used on the CG000126 pouch-gripper robot 
 - [ ] **PROJECT cell holds the project code** (e.g. `CG000126`), in bold. **No CUSTOMER field.**
 - [ ] **DRAWN is always Nimish Bhatt.** The PDF author metadata is Nimish Bhatt too.
 - [ ] Drawing number: `<project code>-<area>-<item>`, e.g. `CG000126-EOAT-5L6L`. Assembly/part number in its own cell, e.g. `PG-5L6L-000`.
-- [ ] Date as `YYYY-MM-DD`. Sheet as `n/N`. Projection: first angle, shown by symbol.
+- [ ] Date as `YYYY-MM-DD`. Sheet as `n/N`. **Projection: always third angle** (Nimish, 2026-12-10), shown by the ISO symbol (cone side view on the left, its narrow end towards the two circles on the right) and the words "third angle".
 - [ ] REVISION NOTE: latest revision first, at most two lines (`C: what changed. B: …`). The full history lives in the project notes.
 - [ ] Don't repeat title-block content (mass, scale, drawn-by, date, revision, project) in notes or view labels.
 - [ ] Mark data that is not final in STATUS (e.g. `DRAFT – INFO`, `PRELIMINARY`).
@@ -57,6 +57,7 @@ Small grey cell labels at the top-left of each cell; the value below it.
 
 - [ ] **Don't use SolidCraft's drawing feature** (still missing basic drawing functions). Export view DXFs from SolidCraft (`file.export_view_dxf`, near-orthographic camera, VISIBLE layer only, hide reference bodies first) and build the sheet in Python.
 - [ ] Generator: `pouch_gripper/drawings/RTM_datasheet_gds.py` (`title_block()` draws RTM-TB-A3); per-job configs in `PG_datasheets_make_all.py`. Machine-readable cell definition: `company_assets/RoboTechMech_title_block_RTM-TB-A3.json` (all in Claude storage on G:).
+- [ ] Arrange views in **third angle**: the front view as base; right view (seen from +X) on its right, left view on its left, top view above, bottom view below. SolidCraft cameras for view DXFs (Z up): front = yaw 0 (seen from −Y), right = yaw −π/2, left = yaw +π/2, bottom = pitch −π/2. Name views FRONT / RIGHT / BOTTOM etc.
 - [ ] View labels below the views, with name and scale. Dimensions clear of views, title block and each other. Render the sheet and check it before delivery.
 
 ## Robot data sheets (EOAT)

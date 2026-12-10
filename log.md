@@ -239,3 +239,9 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - [Pouch grippers](./projects/CG000126/pouch-grippers.md): new 10 Dec section (5L6L v23–v26: sharp welded corners, M5 QC90-B screws and Ø5.5 holes, vertical blow-off fittings, merged windows, symmetric gussets, payload v26), model table, drawings table and open items updated.
 - Files touched: playbooks/drawing-title-block.md, playbooks/cad-workflow-rules.md, projects/CG000126/pouch-grippers.md
 - Open follow-ups: part-drawing cell widths for row 4 of the title block; M5 changer screws and M8×16 12.9 flange screws on 1L2L/3L4L; 3L4L height to 170 mm; 5L6L flat DXF.
+
+## 2026-12-10: Third-angle projection for all drawings
+
+- [Drawing title block](./playbooks/drawing-title-block.md): projection is always third angle (symbol and view arrangement, with the SolidCraft camera yaw/pitch for each view); [CAD workflow rules](./playbooks/cad-workflow-rules.md) updated to match.
+- CG000126 data sheets rebuilt: end view replaced by a RIGHT view (from +X) right of the FRONT view, BOTTOM view below, third-angle symbol.
+- Files touched: playbooks/drawing-title-block.md, playbooks/cad-workflow-rules.md
