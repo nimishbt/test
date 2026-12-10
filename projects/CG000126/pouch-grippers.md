@@ -7,7 +7,7 @@ tags:
   - EOAT
   - IRB390
 title: CG000126 pouch grippers — design state, checks, drawings
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # CG000126 pouch grippers — design state (Dec 2026)
 
@@ -16,9 +16,9 @@ Part of [[projects/CG000126/brief]]. Robot ABB IRB 390-15/1300 (tool flange Ø10
 ## Current models
 | Gripper | Model | Cups | Tilt (locks) | Gripper mass |
 |---|---|---|---|---|
-| 1L/2L | gripper_1L_2L_v11 | 2 × Piab BGI80S50 B1 Ø80 | 8° (5.5/8/10.5) | 2.04 kg |
-| 3.2L/4L | gripper_3L2_4L_v8 (4 Dec 2026) | 2 × Ø80 B1 + 1 × BGI63-2S50 B3 | 13° (10.5/13/15.5) | 2.56 kg |
-| 5L/6L | gripper_5L_6L_v22 (9 Dec 2026) | 1 × BGI80S50 B3 + 4 × BGI63-2S50 B1 | 12° (9.5/12/14.5) | 3.29 kg (v15; not re-measured) |
+| 1L/2L | gripper_1L_2L_v13 | 2 × Piab BGI80S50 B1 Ø80 | 8° (5.5/8/10.5) | 2.09 kg |
+| 3.2L/4L | gripper_3L2_4L_v8 (4 Dec 2026) | 2 × Ø80 B1 + 1 × BGI63-2S50 B3 | 13° (10.5/13/15.5) | 2.48 kg |
+| 5L/6L | gripper_5L_6L_v26 (10 Dec 2026) | 1 × BGI80S50 B3 + 4 × BGI63-2S50 B1 | 12° (9.5/12/14.5) | 2.99 kg |
 
 Intermediate saves: 3L4L v6, v7 (pre-session), 5L6L v12–v14, v16–v21. Design rule from Rocky (4 Dec 2026): match cups at the **compressed** lip plane (under vacuum), not the free lip. All cutouts and trim corners get corner radii.
 
@@ -42,7 +42,15 @@ Pouch mass 1.10 kg/L nominal; worst case 1.29 kg/L also checked. All pass mass, 
 3 robots; line 120/80/60/60/50/50 pouches/min (1/2/3.2/4/5/6 L); worst pick-to-place 932 mm. Grip limit from cup area at −60 kPa × 50 %, μ 0.5, SF 2 → suggested PathAccLim 50/20/15/10/15/10 m/s². Belt 32/42/50 m/min; last 20–30 mm at ≤0.3 m/s; GripLoad after vacuum-OK; blow 50–100 ms.
 
 ## Drawings
-Robot data sheets PG-xxx-000 (A3, 2 sheets, text sized for A4 print): 1L2L v11, 3L4L v5, 5L6L v4 + `PG_<code>_tooldata_<rev>.mod` RAPID modules. Not yet updated for 3L4L v5 / 5L6L v11 bulkhead change (≈ +10 g). Flat DXFs need re-export after bulkhead change.
+Robot data sheets PG-xxx-000 (A3, 2 sheets), current as of 10 Dec 2026, all with the standard [RTM-TB-A3 title block](../../playbooks/drawing-title-block.md) (RTM logo, PROJECT CG000126) and the Z height H (flange face → top-most free lip, middle lock):
+
+| Sheet | Rev | Model | H | RAPID module |
+|---|---|---|---|---|
+| PG-5L6L-000_robot_data_sheet_v7.pdf (CG000126-EOAT-5L6L) | C | v26 | 170.0 mm | PG_5L6L_tooldata_v6.mod |
+| PG-1L2L-000_robot_data_sheet_v13.pdf (CG000126-EOAT-1L2L) | B | v13 | 190.0 mm | PG_1L2L_tooldata_v12.mod |
+| PG-3L4L-000_robot_data_sheet_v7.pdf (CG000126-EOAT-3L4L) | B, PRELIMINARY | v8 | 166.6 mm (target 170) | PG_3L4L_tooldata_v6.mod |
+
+Built in Python from SolidCraft view DXFs (`pouch_gripper/drawings/RTM_datasheet_gds.py`, configs in `PG_datasheets_make_all.py`), not with SolidCraft's drawing feature. Flat DXFs of the 5L6L plate not regenerated after v23–v26.
 
 ## Reach
 CG000126-RCH-001 R2: worst case pouch against far belt edge — 1 L window 772 → 335 mm (0.63 s vs 1.5 s cycle, tight), 5/6 L 706 → 554 mm. Suggested (not decided): side guides ±25 mm or moved robot (RCH-002).
@@ -102,10 +110,24 @@ Gripper heights (robot flange to the lip closest to the flange) set by Rocky: **
 - **Checks:** no timeline errors (thread 278 re-picked after each edit). Plate + bulkhead turned about the pivot to 9.5 / 12 / 14.5°: no contact with the inverted U.
 - **Modelling notes:** SolidCraft won't fillet the outline edges of a sheet-metal body, so corners are cut in the flat (sketch 409). Exactly tangent cut arcs fail ("SMLib face has coincident edges", "cut passes … from a corner"); each arc overshoots its tangency by 1°, leaving a ≈0.001 mm step.
 
+## Changes and checks, 10 Dec 2026 (Claude chat)
+
+### 5L/6L v22 → v26
+- **v23:** welded corners made sharp (front-flange rear-end R5 cuts removed). QC90-B holes in the inverted U Ø4.5 → **Ø5.5 clearance** (QC90-B has M5 threads); 6 × **M5×12 ISO 4762-8.8 + M5 washers** replace the M4×8.
+- **v24:** middle-63 blow-off QSL fittings turned (±101.7° about the thread axis) so the tubes point straight up (+Z); plate window 1 re-cut to line up with them (s −11.8…15.4, Y ±19.5, R5). QSL clearance 3.5 mm.
+- **v25:** rear cut-out pair merged into window 2 (s 20…53, Y ±44); spine slot widened to ±10 over the riser, flare to Y ±18.5. Fitting clearances ≥ 3.0 mm; ejector plugs stay at 0.35 mm in the Ø11 holes (enlarging would leave a 1.6 mm web). Hand estimate of the merge: −15 % I, −17 % J locally, ≈ 4–6 % more overall deflection (not FEA).
+- **v26:** U corner gussets made symmetric, isosceles 22 × 22 mm (6.2 g each); U wall slots Z −20.55…−14.45. Tilt check: rear gussets 3.0 / 3.2 / 3.3 mm from the plate at 9.5 / 12 / 14.5°.
+- **Payload v26:** gripper 2.99 kg, CG [−24.4, 0, 84.7] in tool0. 5 L 8.49 kg / Z 185 (allowed 300); 6 L 9.59 kg / Z 191 (279); 6 L at 1.29 kg/L 10.73 kg / Z 196 (262). Pass. TCP on the compressed lip plane [−16.15, 0, 180.21].
+- Thread1 (feature 278) re-picked after each plate edit (same 8 points).
+
+### Drawings
+- New robot data sheets for all three grippers with the RTM-TB-A3 title block and the Z height H (see Drawings above).
+
 ## Open items
+- 1L2L / 3L4L: QC90-B screws M4×8 → M5×12 + washer and U holes → Ø5.5 (as 5L6L v23); flagged on their data sheets.
 - 3.2L/4L height 178.9 → 170 mm (decided 9 Dec, not yet modelled).
 - 5L6L: corner cluster at the riser not rounded yet (first attempt with an L cut + relief circles failed to build).
-- 5L6L v22: re-run the payload check (mass, CG, inertia) and regenerate the data sheet, tooldata and flat DXF.
+- 5L6L v26: regenerate the plate flat DXF.
 - 3L4L: choose A or B for the 63 stack (unmounted ejector + 13.8 mm compressed-lip mismatch); then re-place lip markers.
 - Plugs in ejector side ports where QSL fittings go (1L2L ×2, 3L4L ×3, 5L6L ×5) — modelled in the same G1/8 port as the QSL (260 mm³ overlap each). The 5L6L 63 ejectors are one shared component and the clashing plug alternates sides, so removing it needs independent ejector components. Awaiting Rocky.
 - 1L2L/3L4L flange screws to M8×16 12.9.
@@ -113,5 +135,4 @@ Gripper heights (robot flange to the lip closest to the flange) set by Rocky: **
 - 5L6L pouch reference bodies still at the old free-lip plane (80 B3 bellow cuts into them) — move to compressed plane?
 - 3L4L tab slots / U notches have sharp corners — add R0.5 reliefs?
 - Aluminium sheet metal (4 mm) as v16?
-- Robot data sheets / tooldata `.mod` / flat DXFs need regenerating for 3L4L v8 and 5L6L v15.
 - Verify ABB flange thread depth + dowel position; tool0 X direction; weigh real pouches; LoadIdentify; RobotStudio checks.

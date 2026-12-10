@@ -232,3 +232,10 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Files touched: projects/CG000126/pouch-grippers.md, projects/CG000126/brief.md
 - Open follow-ups: 3.2L/4L height change; 5L6L riser corners; 5L6L payload re-check, data sheet, tooldata and DXF.
 
+## 2026-12-10: Standard title block RTM-TB-A3; CG000126 5L6L v23–v26 and new data sheets
+
+- Added [Drawing title block](./playbooks/drawing-title-block.md) (approved): one RoboTechMech title block for all drawings, with the RTM logo, a PROJECT cell holding the project code, no customer field, drawn by Nimish Bhatt. Also records: no SolidCraft drawing feature (sheets built from view DXFs), and the Z height H on every gripper data sheet.
+- Linked it from [CAD workflow rules](./playbooks/cad-workflow-rules.md) (Drawings for vendors).
+- [Pouch grippers](./projects/CG000126/pouch-grippers.md): new 10 Dec section (5L6L v23–v26: sharp welded corners, M5 QC90-B screws and Ø5.5 holes, vertical blow-off fittings, merged windows, symmetric gussets, payload v26), model table, drawings table and open items updated.
+- Files touched: playbooks/drawing-title-block.md, playbooks/cad-workflow-rules.md, projects/CG000126/pouch-grippers.md
+- Open follow-ups: part-drawing cell widths for row 4 of the title block; M5 changer screws and M8×16 12.9 flange screws on 1L2L/3L4L; 3L4L height to 170 mm; 5L6L flat DXF.

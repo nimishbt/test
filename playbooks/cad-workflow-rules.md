@@ -119,6 +119,8 @@ From a sheet-metal channel job (2026-11-30). Approved by Nimish.
 
 ## Drawings for vendors
 
+All drawings use the standard RoboTechMech title block RTM-TB-A3: RTM logo, project code in the PROJECT cell, no customer field. See [Drawing title block](./drawing-title-block.md). Don't make drawings with SolidCraft's drawing feature; build them from view DXFs (2026-12-10).
+
 Approved by Nimish (2026-11-30).
 
 - [ ] **Everything on a drawing must update from the 3D model.** Manual edits and model changes happen all the time, and everyone assumes the drawing follows the model. Leave out any dimension, leader, table or note that won't update with the CAD. That includes dimensions drawn on a sheet sketch and bend tables or hole positions typed in as fixed text. If the CAD tool can't make an item associative, leave it off the drawing and carry it in the DXF or the model instead.
