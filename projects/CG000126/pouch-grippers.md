@@ -22,7 +22,7 @@ Part of [[projects/CG000126/brief]]. Robot ABB IRB 390-15/1300 (tool flange Ø10
 
 Intermediate saves: 3L4L v6, v7 (pre-session), 5L6L v12–v14, v16–v21. Design rule from Rocky (4 Dec 2026): match cups at the **compressed** lip plane (under vacuum), not the free lip. All cutouts and trim corners get corner radii.
 
-Common build: Al adapter Ø100×14 (spigot Ø56 g6, dowel Ø8×16) → Gimatic QC90 (A: 3 × M6×16, B: 6 × M4×8 + washer) → sheet-metal inverted U (MS) → tilting cup plate (3 mm MS) on pivot + M4 lock screws in tapped plate holes. One Piab VGS4005 ejector per cup; blow-off via Festo QSL-G1/8-6 in a spare G1/8 vacuum port, Ø6 tube. Lip-to-lip gap 10 mm on all grippers.
+Common build: Al adapter Ø100×14 (spigot Ø56 g6, dowel Ø8×16) → Gimatic QC90 (A: 3 × M6×16, B: 6 × M5×12 + washer into Ø5.5 holes — QC90-B has M5 threads; 5L6L since v23, 1L2L/3L4L still M4×8 in model, to change) → sheet-metal inverted U (MS) → tilting cup plate (3 mm MS) on pivot + M4 lock screws in tapped plate holes. One Piab VGS4005 ejector per cup; blow-off via Festo QSL-G1/8-6 in a spare G1/8 vacuum port, Ø6 tube. Lip-to-lip gap 10 mm on all grippers.
 
 ## Design history highlights
 - Engraving (laser marking) removed on all; fasteners added: M8 flange screws, M6/M4 changer screws, dowel, ejector screws (3L4L M4×20 through spacer on 80s, M4×10 on 63; 5L6L M4×10 direct to plate on 63s, M4×8+washer on 80).
