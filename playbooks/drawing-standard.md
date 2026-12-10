@@ -45,10 +45,11 @@ Approved by Nimish (2026-12-10). Applies to every drawing: parts, assemblies, da
 - [ ] View labels **below** the views, with name and scale.
 - [ ] Dimensions clear of the views, the title block and each other.
 - [ ] Render every sheet and look at it before delivery.
+- [ ] Text stays readable when an A3 sheet is printed on A4: smallest text at least 3.6 mm on A3 (about 7 pt on A4). Split onto more sheets rather than shrink the text.
 
 ### D4 – Honest content
 
-- [ ] A data sheet carries the key interface sizes its user needs. Gripper data sheets show the **Z height H**: flange face (tool0) to the top-most free cup lip point, at the middle lock, dimensioned on the front view and listed in the key data. They also carry tool data, TCPs, payload data and the load-diagram check.
+- [ ] A data sheet carries the key interface sizes its user needs. Gripper data sheets show the **Z height H**: flange face (tool0) to the top-most free cup lip point, at the middle lock, dimensioned on the front view and listed in the key data. They also carry tool data, TCPs, payload data, the load-diagram check and motion notes for the automation engineer (speeds, accelerations, pick/place sequence).
 - [ ] Anything where the model does not yet match a known requirement (wrong fasteners, a height not modelled, an open design choice) is flagged on the sheet itself, and the STATUS cell says `PRELIMINARY` or `DRAFT` until it is fixed.
 
 ## Title block RTM-TB-A3: layout

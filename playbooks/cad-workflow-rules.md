@@ -139,6 +139,7 @@ Approved by Nimish (2026-12-10). Learned in SolidCraft; applies to most CAD tool
 ### C1 – Target precisely
 
 - [ ] Name the document or tab explicitly whenever more than one is open. The "active" tab is not always the one you think.
+- [ ] Before working on a model, check for newer versions in the folder and for changes made in other chats.
 - [ ] Move parts in world coordinates, about a defined axis and origin (local-space moves went wrong).
 - [ ] A component placed more than once moves once per placement. Move the placements (occurrences), not the shared part.
 
@@ -147,11 +148,16 @@ Approved by Nimish (2026-12-10). Learned in SolidCraft; applies to most CAD tool
 - [ ] Re-pick features that lose their references after an edit (SolidCraft threads lose their faces after every plate or flat-cut edit). Record the pick points so the re-pick is repeatable.
 - [ ] When exact tangency fails in a cut, let the arc overshoot its tangency slightly.
 - [ ] Run clearance checks against a named list of parts (SolidCraft `inspect.clearance` with `against`); `bodies` alone only checks those bodies against each other.
+- [ ] Cuts through a sheet-metal bend go in the flat pattern (between unfold and refold), so they also appear in the laser flat.
+- [ ] A model rebuilds with zero feature errors before it is saved as a release version.
+- [ ] Expected interferences are screws in threads, fittings in ports and parts nested inside vendor models. Investigate anything else.
 
 ### C3 – Versioning
 
 - [ ] Save each change as a new version (`_v23`, `_v24` …) and never overwrite.
-- [ ] Ask before pushing batch commands.
+- [ ] Show the proposed change as an inline diagram, then ask before pushing batch commands.
+- [ ] Every output file carries its revision in its name (data sheets, RAPID .mod files, DXFs); never overwrite an older one.
+- [ ] Re-export a part's flat DXF after any change to its outline or slots.
 - [ ] Save only to the project folder in Claude storage on G:, never to local or temp folders.
 
 ## Safety

@@ -253,3 +253,5 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - New [Machine design checks](./playbooks/machine-design-checks.md): M1 edges, holes and fasteners (welded corners sharp, vendor thread clearance holes, robot-maker fasteners); M2 fittings, routing and openings (≥ 3 mm or recorded, stiffness estimate before merging); M3 re-check at every position plus payload.
 - [CAD workflow rules](./playbooks/cad-workflow-rules.md): new "CAD tool practice" section C1 target precisely, C2 repair and verify after edits, C3 versioning; Drawings for vendors now points to D1–D4 and M1–M3.
 - Files touched: playbooks/drawing-standard.md, playbooks/machine-design-checks.md, playbooks/cad-workflow-rules.md
+
+- 2026-12-10: Rules from the CG000126 gripper chat added (approved): [[playbooks/machine-design-checks]] M1–M3 additions + new M4 assembly path; [[playbooks/cad-workflow-rules]] C1–C3 additions; [[playbooks/drawing-standard]] D3/D4 additions; new draft [[playbooks/reach-analysis]]. Fixed QC90-B screw (M5×12) in [[projects/CG000126/pouch-grippers]]. Open: Z height free vs compressed lip.
