@@ -234,7 +234,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 
 ## 2026-12-10: Standard title block RTM-TB-A3; CG000126 5L6L v23–v26 and new data sheets
 
-- Added [Drawing title block](./playbooks/drawing-title-block.md) (approved): one RoboTechMech title block for all drawings, with the RTM logo, a PROJECT cell holding the project code, no customer field, drawn by Nimish Bhatt. Also records: no SolidCraft drawing feature (sheets built from view DXFs), and the Z height H on every gripper data sheet.
+- Added [Drawing title block](./playbooks/drawing-standard.md) (approved): one RoboTechMech title block for all drawings, with the RTM logo, a PROJECT cell holding the project code, no customer field, drawn by Nimish Bhatt. Also records: no SolidCraft drawing feature (sheets built from view DXFs), and the Z height H on every gripper data sheet.
 - Linked it from [CAD workflow rules](./playbooks/cad-workflow-rules.md) (Drawings for vendors).
 - [Pouch grippers](./projects/CG000126/pouch-grippers.md): new 10 Dec section (5L6L v23–v26: sharp welded corners, M5 QC90-B screws and Ø5.5 holes, vertical blow-off fittings, merged windows, symmetric gussets, payload v26), model table, drawings table and open items updated.
 - Files touched: playbooks/drawing-title-block.md, playbooks/cad-workflow-rules.md, projects/CG000126/pouch-grippers.md
@@ -242,6 +242,14 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 
 ## 2026-12-10: Third-angle projection for all drawings
 
-- [Drawing title block](./playbooks/drawing-title-block.md): projection is always third angle (symbol and view arrangement, with the SolidCraft camera yaw/pitch for each view); [CAD workflow rules](./playbooks/cad-workflow-rules.md) updated to match.
+- [Drawing title block](./playbooks/drawing-standard.md): projection is always third angle (symbol and view arrangement, with the SolidCraft camera yaw/pitch for each view); [CAD workflow rules](./playbooks/cad-workflow-rules.md) updated to match.
 - CG000126 data sheets rebuilt: end view replaced by a RIGHT view (from +X) right of the FRONT view, BOTTOM view below, third-angle symbol.
 - Files touched: playbooks/drawing-title-block.md, playbooks/cad-workflow-rules.md
+
+## 2026-12-10: Session rules merged and generalised (D1–D4, M1–M3, C1–C3)
+
+- The 25 rules from the CG000126 gripper session were merged into 10 general rules (approved by Nimish).
+- Renamed `playbooks/drawing-title-block` to [Drawing standard](./playbooks/drawing-standard.md) and rewrote it around D1 sheet standard, D2 views from the 3D model (SolidCraft camera set), D3 layout check and D4 honest content; the title-block layout is kept as reference.
+- New [Machine design checks](./playbooks/machine-design-checks.md): M1 edges, holes and fasteners (welded corners sharp, vendor thread clearance holes, robot-maker fasteners); M2 fittings, routing and openings (≥ 3 mm or recorded, stiffness estimate before merging); M3 re-check at every position plus payload.
+- [CAD workflow rules](./playbooks/cad-workflow-rules.md): new "CAD tool practice" section C1 target precisely, C2 repair and verify after edits, C3 versioning; Drawings for vendors now points to D1–D4 and M1–M3.
+- Files touched: playbooks/drawing-standard.md, playbooks/machine-design-checks.md, playbooks/cad-workflow-rules.md

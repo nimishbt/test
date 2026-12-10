@@ -119,7 +119,7 @@ From a sheet-metal channel job (2026-11-30). Approved by Nimish.
 
 ## Drawings for vendors
 
-All drawings use the standard RoboTechMech title block RTM-TB-A3: RTM logo, project code in the PROJECT cell, no customer field. See [Drawing title block](./drawing-title-block.md). Don't make drawings with SolidCraft's drawing feature; build them from view DXFs. Always third-angle projection (2026-12-10).
+All drawings follow the [Drawing standard](drawing-standard.md) (D1–D4): title block RTM-TB-A3 with the RTM logo and the project code, no customer field, third-angle projection, views exported from the 3D model rather than made with SolidCraft's drawing feature (2026-12-10). Design checks before drawing: [Machine design checks](machine-design-checks.md) (M1–M3).
 
 Approved by Nimish (2026-11-30).
 
@@ -131,6 +131,28 @@ Approved by Nimish (2026-11-30).
 - [ ] Give each sheet-metal part its own flat-pattern sheet: bend lines, a label on each bend (number, angle, direction, radius, centreline position) and a bend table with the bend sequence and flange heights. All of it must be associative, per the first rule above.
 - [ ] The laser shop gets a separate DXF with cut geometry only: no text, bend lines or sheet border, all parts nested on standard sheets.
 - [ ] The vendor package is a drawing PDF, a DXF per part, nested-sheet DXFs and the cut-only laser DXF.
+
+## CAD tool practice
+
+Approved by Nimish (2026-12-10). Learned in SolidCraft; applies to most CAD tools.
+
+### C1 – Target precisely
+
+- [ ] Name the document or tab explicitly whenever more than one is open. The "active" tab is not always the one you think.
+- [ ] Move parts in world coordinates, about a defined axis and origin (local-space moves went wrong).
+- [ ] A component placed more than once moves once per placement. Move the placements (occurrences), not the shared part.
+
+### C2 – After edits, repair and verify
+
+- [ ] Re-pick features that lose their references after an edit (SolidCraft threads lose their faces after every plate or flat-cut edit). Record the pick points so the re-pick is repeatable.
+- [ ] When exact tangency fails in a cut, let the arc overshoot its tangency slightly.
+- [ ] Run clearance checks against a named list of parts (SolidCraft `inspect.clearance` with `against`); `bodies` alone only checks those bodies against each other.
+
+### C3 – Versioning
+
+- [ ] Save each change as a new version (`_v23`, `_v24` …) and never overwrite.
+- [ ] Ask before pushing batch commands.
+- [ ] Save only to the project folder in Claude storage on G:, never to local or temp folders.
 
 ## Safety
 

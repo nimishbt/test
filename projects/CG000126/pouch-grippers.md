@@ -42,7 +42,7 @@ Pouch mass 1.10 kg/L nominal; worst case 1.29 kg/L also checked. All pass mass, 
 3 robots; line 120/80/60/60/50/50 pouches/min (1/2/3.2/4/5/6 L); worst pick-to-place 932 mm. Grip limit from cup area at −60 kPa × 50 %, μ 0.5, SF 2 → suggested PathAccLim 50/20/15/10/15/10 m/s². Belt 32/42/50 m/min; last 20–30 mm at ≤0.3 m/s; GripLoad after vacuum-OK; blow 50–100 ms.
 
 ## Drawings
-Robot data sheets PG-xxx-000 (A3, 2 sheets), current as of 10 Dec 2026, all with the standard [RTM-TB-A3 title block](../../playbooks/drawing-title-block.md) (RTM logo, PROJECT CG000126) and the Z height H (flange face → top-most free lip, middle lock):
+Robot data sheets PG-xxx-000 (A3, 2 sheets), current as of 10 Dec 2026, all with the standard [RTM-TB-A3 title block](../../playbooks/drawing-standard.md) (RTM logo, PROJECT CG000126) and the Z height H (flange face → top-most free lip, middle lock):
 
 | Sheet | Rev | Model | H | RAPID module |
 |---|---|---|---|---|
