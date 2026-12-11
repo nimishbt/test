@@ -49,7 +49,7 @@ Part of [CG000126 HUL pouch case packer](brief.md). Collected 2026-11-30 from my
 
 ### Geometry image
 
-![Ax5 tilter geometry, DAMS at kit end, 100 mm floor clearance](../2026-hul-pouch-case-packer/images/ax5-geometry-dams-100mm.svg)
+![Ax5 tilter geometry, DAMS at kit end, 100 mm floor clearance](./images/ax5-geometry-dams-100mm.svg)
 
 Schematic redrawn 30 Nov 2026 from the layout coordinates (the original A3 drawing files weren't kept). Positions of O, pins and DAMS pivot are exact; cylinder, kit and motor outlines are indicative.
 
