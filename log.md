@@ -255,3 +255,7 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - Files touched: playbooks/drawing-standard.md, playbooks/machine-design-checks.md, playbooks/cad-workflow-rules.md
 
 - 2026-12-10: Rules from the CG000126 gripper chat added (approved): [[playbooks/machine-design-checks]] M1–M3 additions + new M4 assembly path; [[playbooks/cad-workflow-rules]] C1–C3 additions; [[playbooks/drawing-standard]] D3/D4 additions; new draft [[playbooks/reach-analysis]]. Fixed QC90-B screw (M5×12) in [[projects/CG000126/pouch-grippers]]. Open: Z height free vs compressed lip.
+
+## 2026-12-11: CG000126 transfer mechanism image link fixed
+
+- [Transfer mechanism note](./projects/CG000126/transfer-mechanism.md): corrected the Ax5 geometry image path to the existing project-local SVG.
