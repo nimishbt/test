@@ -20,7 +20,7 @@ Part of [[projects/CG000126/transfer-mechanism]]. Source data: [[external-source
 ## Deliverables (16 Dec 2026)
 
 - Claude Doc: [Parallel kit assembly guide – CG000126 Ax1 / Ax2 / Ax5](https://claude.ai/artifact/NLCdYefZGev8vcJ15ef6bd) — overview tab + one tab per axis; Part A shop floor, Part B automation engineer.
-- Printable PDF: CG000126_Parallel_Kit_Assembly_Guide_RevA.pdf (A4, 30 pages).
+- Printable PDF: CG000126_Parallel_Kit_Assembly_Guide_RevA.pdf (A4, 30 pages), saved in Claude storage 10_Projects/CG000126_HUL-pouch-case-packer/06_Docs.
 
 ## Motor orientation (stated by Nimish, 16 Dec 2026)
 
