@@ -266,3 +266,11 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - New draft [[projects/CG000126/parallel-kit-assembly]]: per-axis torques, belt tension, motor orientation (Ax5 top, Ax1/Ax2 side), proposed drive torque limits (AI), open items; links the Claude Doc guide and the A4 PDF.
 - [[projects/CG000126/transfer-mechanism]]: architecture line now links the new note.
 - Files touched: external-sources/festo-eamm-u-8178456/index.md, projects/CG000126/parallel-kit-assembly.md, projects/CG000126/transfer-mechanism.md
+
+## 2026-12-16: CG000126 vertical reach (pouch sag, robot raise, drops)
+
+- New draft [CG000126 vertical reach note](./projects/CG000126/robot-reach-vertical.md): IRB 390-15 working-range levels, pouch lying vs hanging lengths from photos, belt/box-rim clearance, +40 mm robot raise proposal (AI, not decided), real drop heights, ABB spacer/mounting checks, open items (incl. plate vs robot hole pattern mismatch in 1A_000426_00).
+- [CG000126 brief](./projects/CG000126/brief.md): robot cell geometry links the note.
+- [Reach analysis playbook](./playbooks/reach-analysis.md): new R2 rule set (hanging length, not lying, for lift and drop).
+- Files touched: projects/CG000126/robot-reach-vertical.md, projects/CG000126/brief.md, playbooks/reach-analysis.md
+- Open follow-ups: 1L/5L hanging photos, belt 1707 vs 1710, DXF 3L offset, mounting hole interface, gripper fit in box

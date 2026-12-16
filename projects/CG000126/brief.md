@@ -65,6 +65,7 @@ Project code CG000126 (also called HUL Ph2 case packer, TJ-2 line, HC Liquids). 
   - Receiving station 374 mm below the belt.
 - **Reach finding (AI):** drop height is set mainly by drop radius from the robot centre (tighter inside about 475 mm radius), not by gripper length; 1 L is the worst case.
 - **Reach drawings:** CG000126-RCH-001 and -002 compare current vs moved robot positions, including frame obstructions.
+- **Vertical reach (Dec 2026):** at belt 1707–1710 lifted 5L/6L pouches rub the belt; receiving box rim is at belt height, bottom 1331, fixed. Proposal (AI): raise robot +40 mm on spacers → ~35 mm under 6L, 1L drop ~66 mm. Pouch hanging lengths, drops and ABB mounting checks: [vertical reach note](./robot-reach-vertical.md).
 
 ## Grippers (EOAT)
 
