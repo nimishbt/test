@@ -259,3 +259,10 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 ## 2026-12-11: CG000126 transfer mechanism image link fixed
 
 - [Transfer mechanism note](./projects/CG000126/transfer-mechanism.md): corrected the Ax5 geometry image path to the existing project-local SVG.
+
+## 2026-12-16: CG000126 parallel kit assembly data added
+
+- New source [[external-sources/festo-eamm-u-8178456/index]] (Festo EAMM-U assembly instructions 8178456, 2025-09h, with PDF).
+- New draft [[projects/CG000126/parallel-kit-assembly]]: per-axis torques, belt tension, motor orientation (Ax5 top, Ax1/Ax2 side), proposed drive torque limits (AI), open items; links the Claude Doc guide and the A4 PDF.
+- [[projects/CG000126/transfer-mechanism]]: architecture line now links the new note.
+- Files touched: external-sources/festo-eamm-u-8178456/index.md, projects/CG000126/parallel-kit-assembly.md, projects/CG000126/transfer-mechanism.md

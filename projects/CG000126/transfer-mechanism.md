@@ -23,7 +23,7 @@ Part of [CG000126 HUL pouch case packer](brief.md). Collected 2026-11-30 from my
 - Festo actuators + Festo EMMT-AS motors + Festo CMMT-AS drives; Allen-Bradley dropped.
 - Three servo axes: **Ax1 pusher**, **Ax2 collation bed up/down**, **Ax5 tilter**. Ax3 (width) is manual; Ax4 (hopper slider) removed.
 - Ax1 and Ax2 must be rod-type cylinders (no rodless). THK HSR15 / HSR20 guides take the side loads, so the cylinders are sized for thrust only.
-- **Parallel kit (EAMM-U) on all three axes**; motors cannot be inline.
+- **Parallel kit (EAMM-U) on all three axes**; motors cannot be inline. Assembly values, belt tension and drive limits: [[projects/CG000126/parallel-kit-assembly]]. Motor orientation: Ax5 on top, Ax1 and Ax2 beside the axis.
 - Cycle 7.2 s per station (25 boxes/min over 3 stations).
 
 ## Axis selection (latest)
