@@ -1,10 +1,10 @@
 ---
 cluster: playbooks
-description: "Rules R1 for robot reach and pick-window studies: worst-case product position, frame included, belt-speed studies at constant rate."
+description: "Rules for robot reach studies: R1 pick window (worst-case position, frame, belt speed); R2 vertical reach — mandatory sag test of all SKUs before fixing robot mounting height."
 disciplines:
   - robotics
   - systems
-last_verified: 2026-12-10
+last_verified: 2026-12-16
 owner: me
 phase: detailed-design
 status: draft
@@ -29,6 +29,10 @@ Draft, approved for adding by Nimish (2026-12-10). From CG000126 reach studies R
 
 ## R2 – Vertical reach with flexible products
 
+Rule from Nimish (16 Dec 2026), applies to **all projects**:
+
+- [ ] **Sag test before deciding robot mounting height.** For flexible products (pouches, bags, films), lift every SKU with its real gripper and measure flange to the lowest point of the hanging product, with the ruler running from the flange. Test **all SKUs**, not only the extremes — the worst case for lift clearance and for drop height can be different SKUs (CG000126: 6L for clearance, 1L for drop). Record the values in the project reach note.
+- [ ] Do it **before** the frame and the robot mounting height are frozen. It is critical where pick or place heights cannot be changed afterwards (fixed customer conveyors, receiving boxes, cartons, machines) — then the robot mounting is the only adjustment left. (CG000126: belt and box rim fixed, robot had to be raised 40 mm after build.)
 - [ ] Use the **hanging** length (flange to lowest point, lifted) for lift clearance and drop height, never the lying height. Measure it with the ruler from the flange, per SKU. (CG000126: 1L lies 65, hangs ~140 below the lip.)
 - [ ] Lift clearance = top of working range − hanging length − highest obstacle (belt, guides, box rim) on the path; target ≥ 30 mm.
 - [ ] Drop height = lowest reachable flange at the drop radius − hanging length − receiving bottom. Lowest reach depends on r (IRB 390: deeper inside r 475).

@@ -274,3 +274,8 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 - [Reach analysis playbook](./playbooks/reach-analysis.md): new R2 rule set (hanging length, not lying, for lift and drop).
 - Files touched: projects/CG000126/robot-reach-vertical.md, projects/CG000126/brief.md, playbooks/reach-analysis.md
 - Open follow-ups: 1L/5L hanging photos, belt 1707 vs 1710, DXF 3L offset, mounting hole interface, gripper fit in box
+
+## 2026-12-16: Sag test made a mandatory reach-analysis step
+
+- [Reach analysis playbook](./playbooks/reach-analysis.md) R2: sag test of all SKUs (flange to lowest hanging point, real gripper) required before fixing robot mounting height, for all projects; flagged critical where pick/place heights are fixed. Rule approved by Nimish; shaped by [CG000126 vertical reach](./projects/CG000126/robot-reach-vertical.md).
+- Files touched: playbooks/reach-analysis.md
