@@ -279,3 +279,8 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 
 - [Reach analysis playbook](./playbooks/reach-analysis.md) R2: sag test of all SKUs (flange to lowest hanging point, real gripper) required before fixing robot mounting height, for all projects; flagged critical where pick/place heights are fixed. Rule approved by Nimish; shaped by [CG000126 vertical reach](./projects/CG000126/robot-reach-vertical.md).
 - Files touched: playbooks/reach-analysis.md
+
+## 2026-12-16: Sag test rule widened to all products
+
+- [Reach analysis playbook](./playbooks/reach-analysis.md) R2 reworded per Nimish: the sag test applies to every product type, not only pouches or flexible products; use the lifted length, never resting or catalogue height.
+- Files touched: playbooks/reach-analysis.md

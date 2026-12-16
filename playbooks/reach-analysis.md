@@ -1,6 +1,6 @@
 ---
 cluster: playbooks
-description: "Rules for robot reach studies: R1 pick window (worst-case position, frame, belt speed); R2 vertical reach — mandatory sag test of all SKUs before fixing robot mounting height."
+description: "Rules for robot reach studies: R1 pick window (worst-case position, frame, belt speed); R2 vertical reach — mandatory sag test of every product and SKU before fixing robot mounting height."
 disciplines:
   - robotics
   - systems
@@ -27,13 +27,13 @@ Draft, approved for adding by Nimish (2026-12-10). From CG000126 reach studies R
 - [ ] Belt-speed studies keep products per minute constant and let the gap grow.
 - [ ] Report window length, time in window against the robot cycle, products in window and pick-to-place distances.
 
-## R2 – Vertical reach with flexible products
+## R2 – Vertical reach: sag test for every product
 
 Rule from Nimish (16 Dec 2026), applies to **all projects**:
 
-- [ ] **Sag test before deciding robot mounting height.** For flexible products (pouches, bags, films), lift every SKU with its real gripper and measure flange to the lowest point of the hanging product, with the ruler running from the flange. Test **all SKUs**, not only the extremes — the worst case for lift clearance and for drop height can be different SKUs (CG000126: 6L for clearance, 1L for drop). Record the values in the project reach note.
+- [ ] **Sag test before deciding robot mounting height.** For **every product type** handled (pouches, bags, cartons, cases, bottles, trays, food items — anything), lift every SKU with its real gripper and measure flange to the lowest point of the product as it hangs or deforms when lifted, with the ruler running from the flange. Do not assume a product is rigid: flaps, open lids, bulging film, shifting contents and cup or tool deflection all change the height. If the product truly does not change, the test confirms it. Test **all SKUs**, not only the extremes — the worst case for lift clearance and for drop height can be different SKUs (CG000126: 6L for clearance, 1L for drop). Record the values in the project reach note.
 - [ ] Do it **before** the frame and the robot mounting height are frozen. It is critical where pick or place heights cannot be changed afterwards (fixed customer conveyors, receiving boxes, cartons, machines) — then the robot mounting is the only adjustment left. (CG000126: belt and box rim fixed, robot had to be raised 40 mm after build.)
-- [ ] Use the **hanging** length (flange to lowest point, lifted) for lift clearance and drop height, never the lying height. Measure it with the ruler from the flange, per SKU. (CG000126: 1L lies 65, hangs ~140 below the lip.)
+- [ ] Use the **lifted** length (flange to lowest point while held) for lift clearance and drop height, never the resting or catalogue height. Measure it with the ruler from the flange, per SKU. (CG000126: 1L lies 65, hangs ~140 below the lip.)
 - [ ] Lift clearance = top of working range − hanging length − highest obstacle (belt, guides, box rim) on the path; target ≥ 30 mm.
 - [ ] Drop height = lowest reachable flange at the drop radius − hanging length − receiving bottom. Lowest reach depends on r (IRB 390: deeper inside r 475).
 - [ ] Check what else sits at belt height (box rims, guards) before choosing "lower the belt"; raising the robot moves the whole window.
