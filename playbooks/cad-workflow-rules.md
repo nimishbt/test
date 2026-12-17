@@ -44,7 +44,52 @@ tags: [playbook, cad, data-management, google-drive]
 4. Confirm leveling, installation datums, and alignment with machine modules.
 5. Prefer standard profiles and make fabrication details clear.
 
-## Drive structure
+## Folder structure (Claude storage)
+
+Adopted by Nimish, Dec 2026. Replaces the earlier `CAD-Library/` + `Projects/<YYYY>-<client>-<name>/` layout (kept below for reference until the checklists are reworded).
+
+**Root ("Claude storage"):** `G:\.shortcut-targets-by-id\1h0BzXrjFqtU6oKT5K3iEIYASNFCPt8tG\Nimish Bhatt\Claude` on Nimish's PC, synced to Google Drive (previously `G:\My Drive\Claude`).
+
+```text
+Claude/
+  00_Standards/                  title blocks, templates, company standards
+  01_Library/                    vendor CAD
+    <category>/<maker>/          e.g. pneumatics/festo/
+      <maker>_<partnumber>_<rev>.step / .dxf / .pdf
+      <maker>_<partnumber>_<rev>_simplified.step   (heavy models only)
+  10_Projects/
+    <code>_<name>/               e.g. CG000126_HUL-pouch-case-packer/
+      01_CAD/                    working models, sub-folders by assembly (e.g. grippers/)
+      02_Drawings/
+      03_Calcs/
+      04_Vendor/
+      05_Images/
+      06_Docs/
+      Released/Rev-X/            frozen release sets
+      Superseded/
+  20_Develop/                    R&D, e.g. Venturi
+  90_Archive/
+```
+
+### Folder rules
+
+- [ ] Save every file to Claude storage on G: (Drive-synced). Never save work in local or temp folders (e.g. SolidCraft recovery/temp). Ask for folder access when it is needed.
+- [ ] Before creating files, ask Nimish to create the folder and name it. Don't create Drive folders without his say-so.
+- [ ] Project folders are named `<project code>_<short-name>`, using the project code from the title block (e.g. CG000126).
+- [ ] Don't use the connected Google Drive account (nimishbt gmail) unless Nimish says so; work through the G: folder.
+
+### Old folder names used in the checklists below
+
+| Old | New |
+| --- | --- |
+| `CAD-Library/` | `01_Library/` |
+| `02-WIP/` (incl. `02-WIP/concept/`) | `01_CAD/` |
+| `03-Released/Rev-X/` | `Released/Rev-X/` |
+| `04-Superseded/` | `Superseded/` |
+| `01-Input/` (client data as received) | TODO: not yet placed in the new scheme |
+| `05-Outgoing/` (what was sent, to whom, when) | TODO: not yet placed in the new scheme |
+
+## Old Drive structure (superseded Dec 2026)
 
 ```text
 CAD-Library/
