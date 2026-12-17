@@ -294,3 +294,8 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 
 - [CAD workflow rules](./playbooks/cad-workflow-rules.md): new section "Folder structure (Claude storage)" with the scheme Nimish adopted in Dec 2026 (00_Standards, 01_Library, 10_Projects/<code>_<name> with 01_CAD to 06_Docs, Released/Rev-X and Superseded, 20_Develop, 90_Archive), the G: root path, and the folder rules (save only to Claude storage, ask before creating folders, no nimishbt Drive connector). The old layout is kept below it, marked superseded, with an old-to-new name mapping. Client-input and outgoing folders are not yet placed in the new scheme (TODO).
 - Files touched: playbooks/cad-workflow-rules.md
+
+## 2026-12-17: Change traceability strategies (research)
+
+- New research note [Change traceability strategies](./research/change-traceability-strategies.md) (status: draft): ideation on tracing design changes across electrical/pneumatic/control loops (tags, tag register, function loops, C&E matrix, generated map, GRAFCET) and interlinked moving assemblies (skeleton, interface register, motion envelopes, timing chart, driven numbers, automated recheck), plus change classes, margins, DSM, modular and standard interfaces. To move to playbooks once implemented.
+- Files touched: research/change-traceability-strategies.md
