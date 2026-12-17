@@ -289,3 +289,8 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 
 - [CAD workflow rules](./playbooks/cad-workflow-rules.md) C3 updated per Nimish: always show a 2D diagram (cross-section or layout with dimensions) of the proposed change before building or modifying anything in 3D, then ask before pushing batch commands.
 - Files touched: playbooks/cad-workflow-rules.md
+
+## 2026-12-17: Folder structure rules added
+
+- [CAD workflow rules](./playbooks/cad-workflow-rules.md): new section "Folder structure (Claude storage)" with the scheme Nimish adopted in Dec 2026 (00_Standards, 01_Library, 10_Projects/<code>_<name> with 01_CAD to 06_Docs, Released/Rev-X and Superseded, 20_Develop, 90_Archive), the G: root path, and the folder rules (save only to Claude storage, ask before creating folders, no nimishbt Drive connector). The old layout is kept below it, marked superseded, with an old-to-new name mapping. Client-input and outgoing folders are not yet placed in the new scheme (TODO).
+- Files touched: playbooks/cad-workflow-rules.md
