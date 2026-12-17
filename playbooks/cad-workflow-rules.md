@@ -155,7 +155,7 @@ Approved by Nimish (2026-12-10). Learned in SolidCraft; applies to most CAD tool
 ### C3 – Versioning
 
 - [ ] Save each change as a new version (`_v23`, `_v24` …) and never overwrite.
-- [ ] Show the proposed change as an inline diagram, then ask before pushing batch commands.
+- [ ] Always show a 2D diagram (cross-section or layout with dimensions) of the proposed change before building or modifying anything in 3D, then ask before pushing batch commands.
 - [ ] Every output file carries its revision in its name (data sheets, RAPID .mod files, DXFs); never overwrite an older one.
 - [ ] Re-export a part's flat DXF after any change to its outline or slots.
 - [ ] Save only to the project folder in Claude storage on G:, never to local or temp folders.

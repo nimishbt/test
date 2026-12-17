@@ -284,3 +284,8 @@ Append-only audit trail. Add one dated entry per turn that creates, edits, or re
 
 - [Reach analysis playbook](./playbooks/reach-analysis.md) R2 reworded per Nimish: the sag test applies to every product type, not only pouches or flexible products; use the lifted length, never resting or catalogue height.
 - Files touched: playbooks/reach-analysis.md
+
+## 2026-12-17: 2D diagram required before 3D CAD changes
+
+- [CAD workflow rules](./playbooks/cad-workflow-rules.md) C3 updated per Nimish: always show a 2D diagram (cross-section or layout with dimensions) of the proposed change before building or modifying anything in 3D, then ask before pushing batch commands.
+- Files touched: playbooks/cad-workflow-rules.md
